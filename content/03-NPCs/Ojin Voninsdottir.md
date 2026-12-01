@@ -24,6 +24,7 @@ aliases: [Ojin]
 ## What She Wants
 
 - **The monster at the top of the mountain killed.** **Great white wings, and it kills deer.** She **sent us up the mountain to fight it** (S79). Presumably the relic is the reward; **that hasn't been stated.**
+- **S80: we killed a white dragon in the cave up there, and we think that was it.** We have **its head and 6 scales.** **We haven't reported back to her yet.**
 
 ## Relationships
 
@@ -34,9 +35,11 @@ aliases: [Ojin]
 ## Notable Moments
 
 - **S79:** the mountain job. **We traded the splint armor made in our [[Phandalin|bastion]] for hides** to survive the cold of the climb. Whether we traded with Ojin's people specifically isn't recorded.
+- **S80:** [[Session 80 - Var - 2026-11-23|the white dragon on her mountain killed]]. Full account at [[Ulfgardian Mounds#Raven Rock|Raven Rock]].
 
 ## Open Questions
 
-- **What's actually on the mountain?** Everything pointed to **a dragon**, but the cave held **kobolds riding frost wolves**. Var's question: **would a white dragon really be here, given how much they usually love their solitude?**
-- **Does killing it earn the Black Ravens' relic, or both of Raven Rock's relics?**
+- ~~**What's actually on the mountain?**~~ **S80: a white dragon, not fully young but not truly grown. Dead. We think it was her monster.**
+- **Does she want its head as proof?** Not recorded.
+- **Does killing the dragon earn the Black Ravens' relic, or both of Raven Rock's relics?**
 - **How much did Jaak's spell cost us with her?**

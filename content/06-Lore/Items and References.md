@@ -16,6 +16,7 @@ tags: [lore, items, index]
 - **Decanter of Endless Water** *(Brawl reward, S61)* — rare; on command produces fresh or salt water (stream/fountain/geyser)
 
 ### Held By [[Var Borgal]]
+- **White dragon scales ×6** *(new, S80)* — taken off the white dragon we killed on [[Ulfgardian Mounds#Raven Rock|Raven Rock]]'s mountain.
 - **Laser pistol** *(new, S77)* — **taken off [[Cardon Malefic|Cardon]]'s flesh blob** in [[Other Locations#Cardon's Hideout (working name)|his hideout]]. **Properties not recorded — get the stats.**
 - **Beads of force ×5** *(S74)* — found going back over rooms we'd passed in the [[Cult of Cyric|cult]] dungeon under [[Yartar]]. **Var has them for now.**
 - **Necromancy books** *(S75)* — Var used **"one of my necromancy books"** to walk [[Sir Joseph Gordon Die Hard|Sir Joseph]] through a *revivify*. Count and titles unrecorded.
@@ -39,10 +40,11 @@ tags: [lore, items, index]
 - **Platinum coins** *(stolen, S64)* — same chest; amount unrecorded
 
 ### Held By [[Gotrek Runehammer]]
+- **The white dragon's head** *(new, S80)* — **taken after we killed it** on [[Ulfgardian Mounds#Raven Rock|Raven Rock]]'s mountain. We think it's the monster [[Ojin Voninsdottir|Ojin]] sent us after; whether she wants the head isn't recorded.
 - **A small stone from home** — possibly a piece of the cleft he was raised in (the [[Cradle of the Stonegiants|Cradle]])
 - **Potion of Resistance** *(Brawl reward, S61)* — uncommon; resistance to one damage type for 1 hour
 - **Periapt of Health** *(Brawl reward, S61)* — rare; immunity to disease while worn
-- **A thunder beast skull** *(new, S79)* — **one of the skeleton thunder lizards' skulls** from [[Ulfgardian Mounds#Morgur's Mound|Morgur's Mound]]. **Gotrek took it to leave on the ship** ([[Ignitamis]]). **Not a relic**: the relic is the gold tooth.
+- **A thunder beast skull** *(S79)* — **one of the skeleton thunder lizards' skulls** from [[Ulfgardian Mounds#Morgur's Mound|Morgur's Mound]]. **Gotrek took it to leave on the ship** ([[Ignitamis]]). **Not a relic**: the relic is the gold tooth.
 
 ### Held By [[Sir Joseph Gordon Die Hard]]
 - **Necklace of Fireballs** *(Brawl reward, S61)* — rare; detach and throw beads as fireballs (DC 15), no attunement, no spell slot
@@ -50,8 +52,9 @@ tags: [lore, items, index]
 - **Magic tattoo** *(singles-champion prize, S61)* — force a creature to **roll a 1**, once per long rest, **3 uses total**
 
 ### Party Resources
-- **The Morgur's Mound relic — a single large gold tooth** *(new, S79)* — dug up at the Thunder Beast mound after we killed the skeleton thunder lizards. **Seems to be the relic; looks like it belonged to a cloud giant.** *(Relic inventory lives on [[Gather Ulfgardian Relics]].)*
-- **Cold-weather hides** *(new, S79)* — **traded for at [[Ulfgardian Mounds#Raven Rock|Raven Rock]]**, in exchange for **our bastion-made splint armor**, to protect us from the cold on the mountain. Count not recorded.
+- **⭐ The white dragon's hoard** *(new, S80 — **undistributed**)* — from the back of the dragon's cave at [[Ulfgardian Mounds#Raven Rock|Raven Rock]], once **we dispelled the ice magic covering it, with good rolls and some roleplaying.** **So much gold, platinum, silver and copper, and many, many items.** **The items were identified, and we'll go over and distribute them next session; no amounts or item names recorded yet.** Itemize it here and move each piece to its holder.
+- **The Morgur's Mound relic — a single large gold tooth** *(S79)* — dug up at the Thunder Beast mound after we killed the skeleton thunder lizards. **Seems to be the relic; looks like it belonged to a cloud giant.** *(Relic inventory lives on [[Gather Ulfgardian Relics]].)*
+- **Cold-weather hides** *(S79)* — **traded for at [[Ulfgardian Mounds#Raven Rock|Raven Rock]]**, in exchange for **our bastion-made splint armor**, to protect us from the cold on the mountain. Count not recorded.
 - **[[Ilin Cotton]]'s belongings** *(new, S74)* — **a picture of [[The Traveling Wilmelons|Jaak's troupe]]** and **his notes about the [[Cult of Cyric|cult]] and his investigation.** **Read the notes.** *(We still have these; only his body went to a [[Harpers|Harper]] at the [[Through and Through Detective Agency]], S76.)*
 - **The Flint Rock relic — the tip of a mithral spear** *(S70)* — **only the tip.** Given **freely** by the **spirits of the Elk clan** at [[Ulfgardian Mounds|Flint Rock]] once we earned **[[The Golden Stag]]'s blessing**. *(**Mithral** — the D&D spelling for the metal. Players' files render it "mythral" / "Mythril".)* **Whether the tip is a usable item or purely a relic to spend is unrecorded** — see [[Gather Ulfgardian Relics]].
 - **⭐ Two blessings — symbolic, no mechanical effect** *(S70, confirmed)* — **[[The Golden Stag]]'s blessing** (given for being *"wanting, but far enough along"* on restoring nature's balance) and **the blessing of the spirits of the Elk Tribe** (given with the relic). **They don't *do* anything.** What they are is **standing with the Ulfgardian dead and with a power of nature** — worth invoking at [[Ulfgardian Mounds|Raven Rock]], not worth a line on a character sheet.

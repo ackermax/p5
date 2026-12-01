@@ -26,7 +26,7 @@ This file is the **reference** for *who's at each mound and how to approach them
 
 | Mound                 | Tribe(s)                   | Chieftain                                                               | Approach                                                                                                     | Difficulty                      |
 | --------------------- | -------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------- |
-| **Raven Rock**        | Black Ravens + Gray Wolves | **[[Ojin Voninsdottir]]** (BR) — **do NOT kill; met S79**; **Syken Nightblaze** (GW) | Diplomacy. **No magic in front of them (S79).** Ojin's price: **kill the monster on the mountain** | Moderate — **in progress (S79)** |
+| **Raven Rock**        | Black Ravens + Gray Wolves | **[[Ojin Voninsdottir]]** (BR) — **do NOT kill; met S79**; **Syken Nightblaze** (GW) | Diplomacy. **No magic in front of them (S79).** Ojin's price: **kill the monster on the mountain** — **a white dragon, we think; killed S80** | Moderate — **in progress (S79–S80)** |
 | **Great Worm Cavern** | Great Worm                 | Warmblood                                                               | Unknown                                                                                                      | Dangerous — assholes            |
 | **One Stone**         | Sky Ponies                 | **[[Arnzan Vashk]]** — *cured S66; **allied***                          | Helped with his illness — **✅ relic obtained (S66)**                                                         | ✅ Done                          |
 | **Beorunna's Well**   | Black Lions + Red Tigers   | —                                                                       | Half lost their way; Red Tigers wicked and cruel                                                             | Mixed                           |
@@ -48,10 +48,12 @@ This file is the **reference** for *who's at each mound and how to approach them
 - **⭐ The Gray Wolves want [[Interitus]] dead.** Var's note: **"Head of Interitus is the only thing the force grey will accept to not attack us."** **The party reads "force grey" as the Gray Wolves**, and the line as meaning **Interitus's own tribe has turned on him and only wants him dead.** That's our reading, not something stated outright. **Why they turned on him isn't recorded.**
 - **We traded the splint armor made in our [[Phandalin|bastion]] for hides** to protect us from the cold on the climb.
 - **Up the mountain:** we **fought ice elementals**, kept moving into the cave, and **saw kobolds riding frost wolves.** **Session ended on the edge of combat.**
+- **The dragon (S80):** **we took care of the kobolds and frost wolves easily** and **made it to the white dragon**, which **wasn't fully young, but not truly grown.** **We killed it after a well-played battle and took its head (Gotrek has it) and 6 scales (Var has them).**
+- **The hoard (S80):** in **the last room at the back of the cave**, **a treasure hoard covered with ice magic.** **We dispelled the ice magic with good rolls and some roleplaying** and got **so much gold, platinum, silver and copper, and many, many items**, identified but to be gone over and distributed next session. **The session ended here.** *(Contents, once itemized, live on [[Items and References]].)*
 
-> **What's up there?** Everything pointed to **a dragon** — white wings, cold, a mountain lair. **Var's question:** is there really **a white dragon** here, given how much they **usually love their solitude**, and why are **kobolds on frost wolves** in its cave? **Not answered.**
+> **What was up there? Answered S80: a white dragon**, which **we think is the monster Ojin meant.** Var's S79 question was whether one would really be here, given how much they **usually love their solitude**. One was. **Why it shared its cave with kobolds and frost wolves isn't recorded.**
 
-**Still unknown:** whether killing the monster earns **one relic or both**; whether there's **any price short of Interitus's head** that keeps the Gray Wolves off us; and whether **Syken Nightblaze** has been met.
+**Still unknown:** what Ojin says when we report back *(we haven't yet)*; whether killing the dragon earns **one relic or both**; whether there's **any price short of Interitus's head** that keeps the Gray Wolves off us; and whether **Syken Nightblaze** has been met.
 
 ### Great Worm Cavern
 Great Worm tribe. **Warmblood** is the brutal chieftain. Relic confirmed.

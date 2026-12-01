@@ -35,7 +35,7 @@ Without Harshnag, the party would be doing freelance giant-fighting. With him, w
 
 What to accomplish before we meet Harshnag again:
 
-- ⬜ Begin gathering [[Ulfgardian Mounds|Ulfgardian relics]] — **well underway: Shining White done (S64), Sky Ponies done and allied (S66); Black Ravens / [[Ulfgardian Mounds|Raven Rock]] is next.** See [[Gather Ulfgardian Relics]].
+- ⬜ Begin gathering [[Ulfgardian Mounds|Ulfgardian relics]] — **well underway: Shining White done (S64), Sky Ponies done and allied (S66); Stone Stand (S69), Flint Rock (S70) and Morgur's Mound (S79) done; at [[Ulfgardian Mounds#Raven Rock|Raven Rock]] now (S79–S80).** See [[Gather Ulfgardian Relics]].
 - ⬜ **Ask [[Krowen Valharrow]] where Harshnag is** — we had the chance in S66 and didn't take it
 - ⬜ Investigate the **rod that points to [[Vonindod]]** — this is intelligence Harshnag will want
 - ⬜ Make contact with **[[Krowen Valharrow]]** if possible; he's hosting Harshnag and will know what Harshnag is working on

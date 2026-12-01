@@ -121,7 +121,11 @@ The standing weekly task:
   - **⭐ The Black Ravens and Gray Wolves are pacted: fight one, fight both.**
   - **⭐ "Head of Interitus is the only thing the force grey will accept to not attack us"**: **the party reads "force grey" as the Gray Wolves**, meaning **[[Interitus]]'s own tribe has turned on him and only wants him dead.** Write it as **the party's reading**, not a stated fact. **Interitus is still Force Grey and still our ally**; why the tribe turned isn't recorded.
   - **The splint armor the bastion made was traded for cold-weather hides.** Which bastion facility made it isn't recorded.
-  - **"Is it really a white dragon?" is Var's question.** Ice elementals, then **kobolds on frost wolves** in the cave. Don't name a dragon until one appears.
+  - **"Is it really a white dragon?" was Var's question. *Answered S80: yes.*** Ice elementals, then **kobolds on frost wolves** in the cave.
+- **S80 canon (Var's file is the only S80 source; the four empty S80 files were deleted 2026-11-30). Rulings confirmed by the user 2026-11-30:**
+  - **The party killed a white dragon, "not fully young, but not truly grown"** (don't assign it an age category). **The party thinks it was [[Ojin Voninsdottir|Ojin]]'s monster**; write that as the party's belief until Ojin confirms it. Unnamed, so **no NPC file**; it lives in [[Ulfgardian Mounds]] under Raven Rock. Why kobolds and frost wolves shared its cave isn't recorded.
+  - **Gotrek has its head; Var has the 6 scales.** **The ice magic was dispelled by good rolls and some roleplaying; no spell or caster to record, so don't ask.** **The hoard's items were identified, but the contents get gone over and distributed in S81.** It's tracked on [[Items and References]] under Party Resources.
+  - **The session ended in the hoard room: not yet reported to Ojin, and no Raven Rock relic in hand.** The relic as reward is still presumed, not stated.
 - **Working names for unnamed places** are allowed when the party has no true name yet — file them under the working name with an explicit callout that it's provisional, and rename when the real name surfaces. Current examples: the **Aasimar Temple** (S67, northeast of Everlund) and **Cardon's hideout** (S76, northeast of Yartar, in [[Other Locations]]; **"Cardon's bunker" is an equally fine working name**, per the user 2026-11-07, and Var calls it "the facility").
 
 ## Folder structure

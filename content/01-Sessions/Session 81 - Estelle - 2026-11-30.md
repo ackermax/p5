@@ -1,11 +1,11 @@
 ---
 tags:
   - session
-date: 2026-11-23
-session-number: 80 - Jaak
+date: 2026-11-30
+session-number: 81 - Estelle
 ---
 
-# Session 80 - Jaak — 2026-11-23
+# Session 81 - Estelle — 2026-11-30
 
 > **In-game date:**
 > **Location:** [[]]
