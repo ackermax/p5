@@ -26,13 +26,17 @@ const INTERNAL_EXPORTS = new Set(["manifest", "default"])
 
 const execAsync = promisify(execCb)
 
-async function cloneWithSubdirAsync({ url, ref, subdir, pluginDir }) {
+async function cloneWithSubdirAsync({ url, ref, subdir, pluginDir, commit }) {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "quartz-plugin-"))
   try {
     if (ref) {
       await execAsync(`git clone --depth 1 --branch ${ref} "${url}" "${tmpDir}"`)
     } else {
       await execAsync(`git clone --depth 1 "${url}" "${tmpDir}"`)
+    }
+    if (commit && commit !== "unknown") {
+      await execAsync(`git fetch --depth 1 origin ${commit}`, { cwd: tmpDir })
+      await execAsync(`git checkout ${commit}`, { cwd: tmpDir })
     }
     const subdirPath = path.join(tmpDir, subdir)
     if (!fs.existsSync(subdirPath)) {
@@ -838,6 +842,7 @@ export async function handlePluginInstallUnified({
               ref: entry.ref,
               subdir: entry.subdir,
               pluginDir,
+              commit: entry.commit,
             })
           } else {
             console.log(
@@ -1105,6 +1110,7 @@ export async function handlePluginInstallUnified({
               ref: entry.ref,
               subdir: entry.subdir,
               pluginDir,
+              commit: entry.commit,
             })
           } else {
             console.log(styleText("cyan", `  → ${name}: cloning...`))
