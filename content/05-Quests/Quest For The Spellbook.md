@@ -11,13 +11,13 @@ giver: Sister Garaele
 
 ## Objective
 
-Recover the **spellbook of [[Bowgentle]]** — the most powerful spellcaster in legend.
+Recover the **spellbook of [[Minor Contacts#Quests Pre-Hooked But Unstarted|Bowgentle]]** — the most powerful spellcaster in legend.
 
 ## Progress So Far
 
 1. ✅ Talked to [[Agatha]] (banshee, north of [[Other Locations|Conyberry]]) — gave her an **ornate comb of silver and jewels**
 2. ✅ Learned the spellbook is **no longer with Agatha**
-3. ⬜ **She traded it to [[Tsernoth]] in [[Other Locations|Iriaebor]]**
+3. ⬜ **She traded it to [[Minor Contacts#Quests Pre-Hooked But Unstarted|Tsernoth]] in [[Other Locations|Iriaebor]]**
 
 ## Next Step
 

@@ -59,7 +59,7 @@ This is the cult Estelle and Jaak escaped from. Previously referred to in our no
 
 ### The Death Knight Ritual
 - Confirmed Cult of Cyric operation
-- Necromancer working from a forgotten mausoleum in [[Kryptgarden Forest]]
+- Necromancer working from a forgotten mausoleum in [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]]
 - Harvested souls from travelers on the **Triboar–Red Larch road**
 - Aim: raise a **Death Knight** anchored by hundreds of bound souls
 - **The party killed the necromancer** before he could finish — at [[Interitus]]'s urging
@@ -118,7 +118,7 @@ This is the cult Estelle and Jaak escaped from. Previously referred to in our no
 - Does the cult know Estelle's true identity / who her mother was?
 - Who is the **Circle** — inner priesthood, council body, ritual structure?
 - Who is the Enhanced Torpor target?
-- Is the [[Death Knight Ritual]] one operation among many?
+- Is the [[The Death Knight Ritual|Death Knight Ritual]] one operation among many?
 - Is the cult tied to or competing with [[Cult of the Dragon]]?
 - ~~**What are the children for?**~~ *(S73)* — **their blood, for the ritual (S74).** *(Original question:)* — the cult **scouted young people with "specific qualities"** before ([[Jaak Greye|Jaak]] was one of their targets; [[Estelle Moonglow Platinum|Estelle]] was raised in that monastery). **Is Yartar the same operation, at scale?**
 - ~~**Did the cult run [[The Exquisites Investigation|the Exquisites circus]]?**~~ — **yes: one of their child-kidnapping operations (S73).** **Is [[The Beliard Mystery|Beliard]] another?**

@@ -23,7 +23,7 @@ At the [[Phandalin]] manor, Gundren walked [[Var Borgal|Var]] through the party'
 
 ## His Family
 
-- **Brother: [[Nundro Rockseeker]]** — referenced; status not detailed in our current notes; worth following up
+- **Brother: Nundro Rockseeker** — referenced; status not detailed in our current notes; worth following up
 
 ## Connection To Var
 
@@ -36,6 +36,6 @@ Gundren **hired 2 dwarves** — a man and a woman — to work at the **Miners Ex
 ## Open Threads
 
 - Why Everlund? What's the job?
-- [[Wave Echo Cave]] / [[The Forge of Spells]] — Gundren's family lore, still in play
+- [[Wave Echo Cave]] / the Forge of Spells — Gundren's family lore, still in play
 - Status of his brother Nundro
 - The two new Miners Exchange employees

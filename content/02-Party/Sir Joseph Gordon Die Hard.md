@@ -53,7 +53,7 @@ Soldier background + Lord's Alliance affiliation + sworn hatred of orcs reads as
 - **The warg attacks the party suffered** — notes mark these as "potentially related to the orcs." Joseph has a stake in figuring out who's behind them.
 - **[[Thogard]]'s [[Northern Beaches Frost Giants|Northern Beaches]] quest** — Lord's Alliance work, right in Sir Joseph's wheelhouse
 - **The [[Lords Alliance|Lord's Alliance]] may have bad people high up** — per the campaign notes, this is a serious concern. Sir Joseph's loyalty puts him personally at risk if true.
-- **Fought "Servants of [[Bahamut]]"** in [[Other Locations|Kryptgarden Forest]] who were actually evil — useful proof that any organization can be infiltrated
+- **Fought "Servants of [[Items and References#Deities / Higher Powers|Bahamut]]"** in [[Other Locations|Kryptgarden Forest]] who were actually evil — useful proof that any organization can be infiltrated
 - **What is the "Die Hard" part of the name?** — earned in a battle? A nickname from his unit? Worth asking the player.
 
 ## Feats

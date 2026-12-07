@@ -15,10 +15,11 @@ giver: Harshnag / circumstances
 - ✅ **Located Harshnag** near [[Goldenfields]] (the "salamander" turned out to be a Behir; rumor still unresolved)
 - ✅ Confirmed Harshnag is **actively working the [[Find Hekaton|Ordening problem]]** as part of [[Force Grey]]
 - ✅ Learned the **oracles among the [[Ulfgardian Mounds|Ulfgardian mound tribes]] will answer Ordening questions in exchange for giant-relic sacrifices**
-- ✅ While we were tracking him, Harshnag was also **aiding merchants beset by ogres** and **spoke with priests of [[Chauntea]] at [[Goldenfields]]** before departing into the northern woods
+- ✅ While we were tracking him, Harshnag was also **aiding merchants beset by ogres** and **spoke with priests of [[Items and References#Deities / Higher Powers|Chauntea]] at [[Goldenfields]]** before departing into the northern woods
 - ⏳ Harshnag is currently traveling to **[[Krowen Valharrow]]** in [[Everlund]]
 - ❓ **S66: we were in Valharrow's tower and Harshnag never came up.** Our notes don't mention him one way or the other — whether he'd been and gone, hadn't arrived, or simply wasn't discussed is **unknown**. **Worth asking Valharrow when we return** for the post-ghost-job audience.
-- ⏳ We are **meeting up with Harshnag again in three months**
+- ✅ ~~We are **meeting up with Harshnag again in three months**~~ **Met S81, outside [[Mirabar]].** **His message: he'd finished his preparations early and would wait outside Mirabar until we were ready to go up the mountain.** On the road in, **we told him how many relics we have available** *(8 as of S81)*.
+- ⏳ **Next: up the mountain from [[Mirabar]] with Harshnag** — **we went into town to stock up first** *(S81)*
 - ✅ **Gate cleared (S58):** [[Thomas]]'s alliance is now secured (see [[The Shanker Job]]), so the Harshnag/Hekaton conversation Thomas was holding back is unblocked
 
 ## What This Quest Connects To
@@ -31,11 +32,11 @@ Harshnag is the spine that connects three otherwise-separate threads:
 
 Without Harshnag, the party would be doing freelance giant-fighting. With him, we are part of the *only coordinated effort* to fix the Ordening.
 
-## The Three-Month Window
+## The Three-Month Window *(closed S81)*
 
-What to accomplish before we meet Harshnag again:
+What we set out to accomplish before meeting Harshnag again. **He finished early and met us outside [[Mirabar]] (S81)**:
 
-- ⬜ Begin gathering [[Ulfgardian Mounds|Ulfgardian relics]] — **well underway: Shining White done (S64), Sky Ponies done and allied (S66); Stone Stand (S69), Flint Rock (S70) and Morgur's Mound (S79) done; at [[Ulfgardian Mounds#Raven Rock|Raven Rock]] now (S79–S80).** See [[Gather Ulfgardian Relics]].
+- ✅ Begin gathering [[Ulfgardian Mounds|Ulfgardian relics]] — **8 in hand by S81: Shining White (S64), One Stone (S66), Stone Stand (S69), Flint Rock (S70), Morgur's Mound (S79), and both [[Ulfgardian Mounds#Raven Rock|Raven Rock]] relics (S81), plus the [[Stronmaus]] statue.** See [[Gather Ulfgardian Relics]].
 - ⬜ **Ask [[Krowen Valharrow]] where Harshnag is** — we had the chance in S66 and didn't take it
 - ⬜ Investigate the **rod that points to [[Vonindod]]** — this is intelligence Harshnag will want
 - ⬜ Make contact with **[[Krowen Valharrow]]** if possible; he's hosting Harshnag and will know what Harshnag is working on

@@ -25,7 +25,7 @@ Sansuri has been summoning him repeatedly. **He has been ignoring her.** Her mos
 The Archmage of Silverymoon has written to warn Zephyros that **[[Doom of the Desert|the Doom of the Desert]] has stirred from her lair and may be set on him**. Valharrow urges him to move his tower and conceal his course.
 
 ### 3. His Own Agent — Tracking [[Harshnag]]
-Zephyros has agents searching for [[Harshnag of Force Grey]] for unknown reasons. The agent's report confirms Harshnag was sighted near [[Goldenfields]] no more than a tenday past, aiding merchants beset by ogres and consulting priests of [[Chauntea|Chauntea]] before vanishing into the northern woods.
+Zephyros has agents searching for [[Harshnag|Harshnag of Force Grey]] for unknown reasons. The agent's report confirms Harshnag was sighted near [[Goldenfields]] no more than a tenday past, aiding merchants beset by ogres and consulting priests of [[Items and References#Deities / Higher Powers|Chauntea]] before vanishing into the northern woods.
 
 ## Why He Matters To Us
 

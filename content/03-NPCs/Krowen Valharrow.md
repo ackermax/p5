@@ -34,7 +34,7 @@ As we flew into Everlund, a **glowing wisp** intercepted us — **a communicatio
 
 The reward for [[The Everlund Apparitions]]. He **introduced the party to the Harper circle network** and is putting one **in our bastion**.
 
-- **Connected:** [[Everlund]], [[Waterdeep]], **[[Other Locations#Mirabar|Mirabar]]**, [[Yartar]], **our bastion**, "and others"
+- **Connected:** [[Everlund]], [[Waterdeep]], **[[Mirabar]]**, [[Yartar]], **our bastion**, "and others"
 - **Not connected:** **[[Other Locations#Neverwinter|Neverwinter]]** — closed off **because of Neverember** *(confirmed — Jaak's notes render it "Never-ember")* — and **[[Other Locations#Baldur's Gate|Baldur's Gate]]**
 - **Cost:** **500 gp in diamond dust** per use, moving **6 people**, **with the attendant present**
 - **Who knows:** **Bright Candles and High Harpers only.** This is Harper-secret.

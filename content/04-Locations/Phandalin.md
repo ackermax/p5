@@ -33,12 +33,12 @@ region: Sword Coast
 ## Resolved
 
 - ✅ **[[The Red Brands]] defeated** (Glasstaff = [[Iarno Albrek]], answered to **the Spyder** = [[Nezznar]])
-- ✅ **[[Mirna]] rescued** from Tresendar Manor (she's from Thundertree, looking for an heirloom)
+- ✅ **[[Minor Contacts#Phandalin|Mirna]] rescued** from Tresendar Manor (she's from Thundertree, looking for an heirloom)
 
 ## Ongoing Threads
 
 - **Party returned to Phandalin (S63)** — flew the [[Ignitamis]] home from [[Waterdeep]]. On arrival: [[Gotrek Runehammer]] & [[Sir Joseph Gordon Die Hard]] reported to [[Sildar Hallwinter]]; [[Jaak Greye]] & [[Estelle Moonglow Platinum]] took the **[[Track the Red Mages|Red Mages]]** mission from [[Sister Garaele]] (pointing to [[Everlund]]); [[Var Borgal|Var]] reviewed **bastion** options with [[Gundren Rockseeker]] at the manor (not all chosen yet).
-- **✅ The bastion teleportation circle** *(S69 — **set up S78**)* — granted by [[Krowen Valharrow]]. **We flew home from [[Yartar]] and got it set up.** **Phandalin is now one hop from [[Everlund]], [[Waterdeep]], [[Yartar]] and [[Other Locations#Mirabar|Mirabar]].** See [[Harpers]]. *(What the materials cost isn't recorded.)*
+- **✅ The bastion teleportation circle** *(S69 — **set up S78**)* — granted by [[Krowen Valharrow]]. **We flew home from [[Yartar]] and got it set up.** **Phandalin is now one hop from [[Everlund]], [[Waterdeep]], [[Yartar]] and [[Mirabar]].** See [[Harpers]]. *(What the materials cost isn't recorded.)*
 - **Back home, briefly** *(S78)* — flew in on the [[Ignitamis]], set up the circle, and **[[Jaak Greye|Jaak]] and [[Estelle Moonglow Platinum|Estelle]] went to [[Sister Garaele]], who comforted Jaak as he questioned whether he should be a [[Harpers|Harper]].** Then out again to [[Ulfgardian Mounds#Morgur's Mound|Morgur's Mound]].
 - **[[Sildar Hallwinter]] is building a militia** to protect the town *(S63)*.
 - **Undead activity** north of Phandalin — Daran Edermath has been investigating

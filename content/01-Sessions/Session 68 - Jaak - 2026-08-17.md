@@ -21,12 +21,12 @@ session-number: 68 - Jaak
 - Blood of ancients. Estelle also has blood of ancients.
 - Our blood allows us to be strong enough to be avatars, vessels of the gods.
 - God of murder [[Bhaal]] tried to use blood of ancient person to inhabit as a vessel
-- [[Cyric]] is the most dangerous god, from the cult of C. Ascended to godhood, he was a human, was rare. Domain of lies and greed, was a trickster. Biggest sin committed was almost destruction of the entire world by killing [[Mystral]]. All magic ceased to exist.
+- [[Cyric]] is the most dangerous god, from the cult of C. Ascended to godhood, he was a human, was rare. Domain of lies and greed, was a trickster. Biggest sin committed was almost destruction of the entire world by killing [[Mystra|Mystral]]. All magic ceased to exist.
 - A group of Aasimar may be able to help Jaak, located in [[Waterdeep]]. At the Halls of Justice. Aasimar created the [[Order of the Gauntlet]]. 
 
 ## NPCs Met
 
-- **[[Altariar]]** — the aasimar spirit *(Jaak's notes write him "Althariel")*; **he summoned the angel here** and answered our questions
+- **[[Althariel|Altariar]]** — the aasimar spirit *(Jaak's notes write him "Althariel")*; **he summoned the angel here** and answered our questions
 - **[[The Angel]]** *(defeated)* — the thing Altariar brought here
 
 ## Places Visited

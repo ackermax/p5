@@ -1,11 +1,11 @@
 ---
 tags:
   - session
-date: 2026-11-30
-session-number: 81 - Sir Joseph
+date: 2026-12-07
+session-number: 82 - Sir Joseph
 ---
 
-# Session 81 - Sir Joseph — 2026-11-30
+# Session 82 - Sir Joseph — 2026-12-07
 
 > **In-game date:**
 > **Location:** [[]]

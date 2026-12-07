@@ -13,7 +13,7 @@ race: Wraith
 
 ## What He Wants
 
-The **[[The Forge of Spells|Forge of Spells]]**. He controls the undead in [[Wave Echo Cave]].
+The **[[Wave Echo Cave|Forge of Spells]]**. He controls the undead in [[Wave Echo Cave]].
 
 ## Why He Matters
 

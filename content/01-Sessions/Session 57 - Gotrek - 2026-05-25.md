@@ -18,7 +18,7 @@ session-number: 57 - Gotrek
 
 - [[Jaak Greye]] spoke with the barkeep at the [[Tavern Misty Beard]] trying to find info about [[Ilin Cotton]], he made [[Jaak Greye]] sign a waver and drink some crazy drink that paralyzed him from the waist down. Barkeep then told [[Jaak Greye]] that [[Ilin Cotton]] came to the tavern to meet with the boss [[Malkyn Serpentwind]]. 
 - [[Ilin Cotton]] was here a few weeks ago looking for [[Malkyn Serpentwind]], but left. He is headed to the town of [[Yartar]] looking into the [[Cult of Cyric|Cult of C]] business.
-- Returned to [[black staff academy]] to help [[Harrick Stonequill]] with his experiment. We went downstairs into the basement for the experiment. He wants us to test his runes, which are different from spells and the weave. Runes can be used by anyone, but they are harder to make. 
+- Returned to [[Blackstaff Academy|black staff academy]] to help [[Harrick Stonequill]] with his experiment. We went downstairs into the basement for the experiment. He wants us to test his runes, which are different from spells and the weave. Runes can be used by anyone, but they are harder to make. 
 - Tested 3 different runes, speed, jump, and flight. We were able to keep some runes as well. Speed rune makes you faster, add 1d100 to movement. Jump rune adds 1d100 to a jump. Flight rune gives 1 minute of hover flight (1d20, 1 might be catastrophic)
 - [[Harrick Stonequill]] gave us cloud giant relic as payment for testing runes as agreed upon. it was a giant statue and was transported to our ship by shitty students. 
 - Waited till evening to meet with [[Drizzt Do'Urden|Drizzt]] to guide us through the sewers to meet [[Thomas]]
@@ -31,7 +31,7 @@ session-number: 57 - Gotrek
 ## Places Visited
 
 - [[Tavern Misty Beard]] filled with strange creatures for waiters, including a skeleton, a tiny dragon, a mushroom man, a lizardman. Barkeep seems to be purveyor of information.
-- [[black staff academy]] returned to help [[Harrick Stonequill]] with his experiment
+- [[Blackstaff Academy|black staff academy]] returned to help [[Harrick Stonequill]] with his experiment
 
 ## Loot & Rewards
 

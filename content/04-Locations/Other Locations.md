@@ -31,16 +31,16 @@ Shorter location notes. Promote any of these to their own file when content grow
 ### Nightstone
 - **A megalith of purple-and-black stone** stands here — a stonehenge that **fell from the clouds** (likely literal — cloud giant origin)
 - Named for the megalith
-- **[[Velrosa Nandar]]** was the Lady of Nightstone — **died in the attack**
+- **[[Minor Contacts#Daggerford / Nightstone|Velrosa Nandar]]** was the Lady of Nightstone — **died in the attack**
 - **The [[Black Network]] attacked Nightstone**, pretending to be allies first
-- **Symbol of [[Asmodeus]]** seen connected to the attack — possible second player beyond the Zhentarim
+- **Symbol of [[Items and References#Deities / Higher Powers|Asmodeus]]** seen connected to the attack — possible second player beyond the Zhentarim
 - **Hill giants** were the original reason Daggerford called us in
 - **Residents were carted away by goblins**
 
 > *Correction (DM, 2026-05-29): the **rod** and **adamantine ring** were previously logged as collected here from Duke Zalto's people. They were collected elsewhere — the **Rod of Vornindod** from the giants hunting Vonindod parts, and the **adamantine ring** from the Fire Giants at [[Other Locations#Triboar|Triboar]]. See [[Items and References]] and [[Vonindod]].*
 
 ### Baldur's Gate
-- [[Jaheira]] (Harper hero) is based here; defeated the Cult of Bhaal here
+- [[Minor Contacts#Quests Pre-Hooked But Unstarted|Jaheira]] (Harper hero) is based here; defeated the Cult of Bhaal here
 - **Not connected** to the [[Harpers|Harper teleportation-circle network]] *(S69)* — no reason given, unlike [[#Neverwinter|Neverwinter]]
 - *(The Wazoo's "skyship wreckage east of Baldur's Gate" is a [BG3 Nautiloid reference](https://baldursgate.fandom.com/) — DM easter egg, not a real lead.)*
 
@@ -78,8 +78,7 @@ Shorter location notes. Promote any of these to their own file when content grow
 - Notable **Triboar** harper presence ([[Waterdeep]] connection)
 
 ### Mirabar
-- **Connected to the [[Harpers|Harper teleportation-circle network]]** *(S69)* — one of the destinations [[Krowen Valharrow]] opened to us
-- Never visited; nothing else known
+- **Promoted to its own file: [[Mirabar]]** *(visited S81)*. Harper circle node; [[Harshnag]] met us there.
 
 ### Silverymoon
 - **[[Krowen Valharrow]]** is Archmage here / **Watcher of the Silver Marches**
@@ -118,11 +117,11 @@ Shorter location notes. Promote any of these to their own file when content grow
 ### Kryptgarden Forest
 - See [[The Death Knight Ritual]] — the necromancer's lair was here
 - [[Interitus]] resides here
-- We met **fake servants of [[Bahamut]]** here while investigating with the **Through&True investigative team** (gold thief case)
+- We met **fake servants of [[Items and References#Deities / Higher Powers|Bahamut]]** here while investigating with the **Through&True investigative team** (gold thief case)
 - **(S63): [[Claugiyliamatar]], an elder green dragon, claims this forest as her realm.** Storm-downed here en route to [[Phandalin]], the party was threatened by her and **talked her down** via the [[Klauth]] connection before flying on.
 
 ### Iriaebor
-- **[[Tsernoth]]** is here; holds [[Bowgentle]]'s spellbook ([[Quest For The Spellbook]])
+- **[[Minor Contacts#Quests Pre-Hooked But Unstarted|Tsernoth]]** is here; holds [[Minor Contacts#Quests Pre-Hooked But Unstarted|Bowgentle]]'s spellbook ([[Quest For The Spellbook]])
 
 ### Ardeep
 - **Town of wood elves**
@@ -140,7 +139,7 @@ Shorter location notes. Promote any of these to their own file when content grow
 - **Source of all knowledge on the Sword Coast** — historians, scholars, religion
 - Biggest religion: **Oghma (sp?) — god of knowledge**
 - Home base of [[Harrick Stonequill]]
-- The next research stop on **Talon / [[Aldith Tresendar|Black Hawk]]**
+- The next research stop on **Talon / [[Items and References#Items Of Interest (Not Ours Yet)|Black Hawk]]**
 
 ### Ice Peak
 - A dragon lives here (no name yet)

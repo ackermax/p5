@@ -19,8 +19,8 @@ Originally an **Eladrin** (fey-wilds ancestor of elves, from a place of chaotic 
 
 ## The Spellbook Trade
 
-We came to her for the **spellbook of [[Bowgentle]]** — most powerful spellcaster in legend. We brought her an **ornate comb made of silver and jewels** as a gift, as instructed.
+We came to her for the **spellbook of [[Minor Contacts#Quests Pre-Hooked But Unstarted|Bowgentle]]** — most powerful spellcaster in legend. We brought her an **ornate comb made of silver and jewels** as a gift, as instructed.
 
-**She traded the spellbook to [[Tsernoth]] from the city of [[Other Locations|Iriaebor]].**
+**She traded the spellbook to [[Minor Contacts#Quests Pre-Hooked But Unstarted|Tsernoth]] from the city of [[Other Locations|Iriaebor]].**
 
 This is the lead for the [[Quest For The Spellbook]].

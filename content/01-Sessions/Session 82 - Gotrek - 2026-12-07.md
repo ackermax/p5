@@ -1,11 +1,11 @@
 ---
 tags:
   - session
-date: 2026-11-30
-session-number: 81 - Estelle
+date: 2026-12-07
+session-number: 82 - Gotrek
 ---
 
-# Session 81 - Estelle — 2026-11-30
+# Session 82 - Gotrek — 2026-12-07
 
 > **In-game date:**
 > **Location:** [[]]

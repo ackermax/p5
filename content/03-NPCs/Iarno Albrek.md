@@ -22,7 +22,7 @@ Iarno was the missing Lord's Alliance mage [[Sildar Hallwinter]] was sent to fin
 
 ## Connections
 
-- **Answered to "the Spyder"** — [[Nezznar]], drow of the [[Society of the Drow|Loyalists of Lolth]]
+- **Answered to "the Spyder"** — [[Nezznar]], drow of the [[Factions#Society of the Drow / Loyalists of Lolth|Loyalists of Lolth]]
 - A note from the Spyder was found on his desk
 - His secret room would not allow anyone in (presumably wards)
 

@@ -9,7 +9,7 @@ faction: Loyalists of Lolth
 
 > **Title:** "The Spyder"
 > **Race:** Drow
-> **Faction:** **Loyalists of Lolth** ([[Society of the Drow]])
+> **Faction:** **Loyalists of Lolth** ([[Factions#Society of the Drow / Loyalists of Lolth|Society of the Drow]])
 > **Status:** **Dead** (party arc)
 
 ## Who He Was

@@ -9,7 +9,7 @@ aliases: [Lords Alliance]
 
 ## Structure (As We Know It)
 
-- **Cloaks** — public-facing branch; [[Redknife]] is named as a contact
+- **Cloaks** — public-facing branch; Redknife is named as a contact
 - **Verdants** — the "branch" or "outpost" structure. [[Sildar Hallwinter]] was of the Griffin Army, a Verdant unit
 - **Griffin Army / Griffin Riders** — winged cavalry; **[[Thogard]]** leads them; specialty: fighting traps and large-scale aerial ops
 - **Order of the Gilded Eye** — broke away from the Order of the Gauntlet but allied

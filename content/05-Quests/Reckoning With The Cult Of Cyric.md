@@ -18,7 +18,7 @@ Bring down the **[[Cult of Cyric]]** and its leadership. They:
 - **Scouted [[Jaak Greye]] (and others) for sacrifice** — Jaak was a high-value target
 - **Kidnapped Jaak for his blood** *(confirmed)* — see [[Jaaks Celestial War]]
 - Have been hunting both since the heist
-- Ran the [[The Death Knight Ritual]] in [[Kryptgarden Forest]] (party stopped this cell)
+- Ran the [[The Death Knight Ritual]] in [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]] (party stopped this cell)
 - Are *likely* the cult [[Other Locations|Javen Tarmikos]] wants destroyed at [[Helm's Hold]]
 
 ## Current Score

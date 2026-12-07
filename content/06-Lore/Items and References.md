@@ -52,7 +52,9 @@ tags: [lore, items, index]
 - **Magic tattoo** *(singles-champion prize, S61)* — force a creature to **roll a 1**, once per long rest, **3 uses total**
 
 ### Party Resources
-- **⭐ The white dragon's hoard** *(new, S80 — **undistributed**)* — from the back of the dragon's cave at [[Ulfgardian Mounds#Raven Rock|Raven Rock]], once **we dispelled the ice magic covering it, with good rolls and some roleplaying.** **So much gold, platinum, silver and copper, and many, many items.** **The items were identified, and we'll go over and distribute them next session; no amounts or item names recorded yet.** Itemize it here and move each piece to its holder.
+- **⭐ The white dragon's hoard** *(S80; **taken S81, still not itemized**)* — from the back of the dragon's cave at [[Ulfgardian Mounds#Raven Rock|Raven Rock]], once **we dispelled the ice magic covering it, with good rolls and some roleplaying.** **So much gold, platinum, silver and copper, and many, many items**, all identified. **S81: we grabbed as much gold as we could, plus the magic items and gems** *(so some coin was left behind)*, and **left some of the items on the [[Ignitamis]]** before moving on. **No amounts, item names, or holders recorded yet.** Itemize it here and move each piece to its holder.
+- **The Black Ravens' relic — a necklace** *(S81)* — given by [[Ojin Voninsdottir|Ojin]]. **The Gray Wolves' relic — a giant dragon bone** *(S81)* — given by [[Interitus]]; **a giant relic** *(confirmed)*. *(Relic inventory lives on [[Gather Ulfgardian Relics]].)*
+- **20 platinum** *(S81)* — **paid at the [[Mirabar]] town hall** for fixing the city's lift, when we turned in the note we got there. **Plus a debt: the Axe of Mirabar owes us one.** *(We also **exchanged currency** at the Golden Hand, "coloring up" into bigger coins.)*
 - **The Morgur's Mound relic — a single large gold tooth** *(S79)* — dug up at the Thunder Beast mound after we killed the skeleton thunder lizards. **Seems to be the relic; looks like it belonged to a cloud giant.** *(Relic inventory lives on [[Gather Ulfgardian Relics]].)*
 - **Cold-weather hides** *(S79)* — **traded for at [[Ulfgardian Mounds#Raven Rock|Raven Rock]]**, in exchange for **our bastion-made splint armor**, to protect us from the cold on the mountain. Count not recorded.
 - **[[Ilin Cotton]]'s belongings** *(new, S74)* — **a picture of [[The Traveling Wilmelons|Jaak's troupe]]** and **his notes about the [[Cult of Cyric|cult]] and his investigation.** **Read the notes.** *(We still have these; only his body went to a [[Harpers|Harper]] at the [[Through and Through Detective Agency]], S76.)*
@@ -73,7 +75,7 @@ tags: [lore, items, index]
 - **Rod of Vornindod** — taken from the **group of giants hunting Vonindod parts**; **the rod points to [[Vonindod]]** *(corrected per DM 2026-05-29; previously logged as Zalto's loot at Nightstone)*
 - **2500 gp** — collected for [[Hantanus Tarm]]
 - **Oil of Etherealness** — [[Skeemo Weirdbottle]] offered **3000 gp** for it (50% above market); we declined per [[Harpers]] guidance. Worth investigating *why* he wants it so badly.
-- **The fortune readings from [[Andressa]]** — write down what she actually said
+- **The fortune readings from [[Minor Contacts#Waterdeep|Andressa]]** — write down what she actually said
 - **[[King]]** — golden retriever. The Order of the Kraken sold him to the [[Waterdeep]] gambling den; we tracked him there via [[The Waterdeep Wazoo Issue 496|the Wazoo]]'s "FOUND!" ad and **rescued him**. Status: with the party. Very good boy.
 
 ## Spent / Inert
@@ -88,8 +90,8 @@ tags: [lore, items, index]
 
 - **[[Jaak Greye]]'s Spider Staff** — *held by [[Lady Morwen Daggerford]]*. **Active recovery.**
 - **The tricolor-feather hat** ("beautiful hat with a tricolor feather") — also at the gambling den
-- **[[Bowgentle]]'s spellbook** — traded by [[Agatha]] to [[Tsernoth]] in [[Other Locations|Iriaebor]]; see [[Quest For The Spellbook]]
-- **[[Mirna]]'s heirloom** in [[Thundertree]] — alchemist's house, plague-marked
+- **[[Minor Contacts#Quests Pre-Hooked But Unstarted|Bowgentle]]'s spellbook** — traded by [[Agatha]] to [[Minor Contacts#Quests Pre-Hooked But Unstarted|Tsernoth]] in [[Other Locations|Iriaebor]]; see [[Quest For The Spellbook]]
+- **[[Minor Contacts#Phandalin|Mirna]]'s heirloom** in [[Thundertree]] — alchemist's house, plague-marked
 
 ## Items Of Interest (Not Ours Yet)
 
@@ -99,7 +101,7 @@ tags: [lore, items, index]
 - **[[Ulfgardian Mounds|Ulfgardian relics]]** — for **sacrifice to the oracles** in exchange for Ordening answers
 - **Bowgentle's spellbook** — see [[Quest For The Spellbook]]
 - **Brutal Falchion ("Ruin to Giants")**
-- **Talon** — sword originally owned by **[[Aldith Tresendar]]** (Black Hawk); more info at [[Other Locations|Candlekeep]]
+- **Talon** — sword originally owned by **Aldith Tresendar** (Black Hawk); more info at [[Other Locations|Candlekeep]]
 
 ## Locations Of Wealth / Trade
 
@@ -125,7 +127,7 @@ tags: [lore, items, index]
 ## Deities / Higher Powers
 
 - **The Watcher** — god of [[Helm's Hold]]
-- **Uthgar (Ulfguard)** — god of strength; once mortal; slew [[Gurt]]
+- **Uthgar (Ulfguard)** — god of strength; once mortal; slew [[Minor Contacts#Giants Of Note (Beyond The Big Players)|Gurt]]
 - **[[Memnor]]** — cloud giant deity ("The Masked Lord") and mythological first cloud giant; followed by the "Masked Ones"
 - **[[Stronmaus]]** — cloud giant deity in our campaign (canonically the storm giant god); sky, clouds, weather, joy
 - **[[Skoraeus Stonebones]]** — stone giant patron; demigod, **son of Amand**; not on this plane; those who represent him are called **Danes**
@@ -134,8 +136,8 @@ tags: [lore, items, index]
 - **[[Cyric]]** — god of murder, tyranny, lies; **a human who ascended to godhood**, and **killed [[Mystra]]** — all magic ceased to exist *(per [[Althariel]], S68)*. See [[Cult of Cyric]]
 - **[[Mystra]]** — goddess of magic; **killed by [[Cyric]]** *(per [[Althariel]], S68)*. Magic obviously works now — unexplained
 - **Asmodeus** — supreme master of the Nine Hells; symbol seen in connection with the [[Other Locations|Nightstone]] attack
-- **Bahamut** — Platinum Dragon, regarded as lawful good (we ran into a *fake* cult of him in [[Kryptgarden Forest]] that was actually evil)
-- **[[Bhaal]]** — god of murder, mostly killed; [[Jaheira]] defeated his cult in Baldur's Gate. **Tried to use a person of ancient blood as a vessel to inhabit** *(per [[Althariel]], S68)* — see [[Blood of the Ancients]]
+- **Bahamut** — Platinum Dragon, regarded as lawful good (we ran into a *fake* cult of him in [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]] that was actually evil)
+- **[[Bhaal]]** — god of murder, mostly killed; [[Minor Contacts#Quests Pre-Hooked But Unstarted|Jaheira]] defeated his cult in Baldur's Gate. **Tried to use a person of ancient blood as a vessel to inhabit** *(per [[Althariel]], S68)* — see [[Blood of the Ancients]]
 - **Tiamat** — currently *active again* per [[Cult of the Dragon]]
 - **Milil** — god of song/bards; "played us a song, seemed like a God"; [[Jaak Greye]] claims he might be his dad (Jaak claims this about a lot of people)
 
@@ -145,7 +147,7 @@ Granted by [[Krowen Valharrow]] as payment for [[The Everlund Apparitions]]. **H
 
 - **Cost:** **500 gp in diamond dust** per use, moving **6 people**
 - **Requirement:** **the attendant must be present** — ours is **[[Droop]]**, at the [[Phandalin|bastion]] circle *(set up S78)*
-- **Connected:** [[Everlund]] · [[Waterdeep]] · [[Other Locations#Mirabar|Mirabar]] · [[Yartar]] · **our bastion** · "and others"
+- **Connected:** [[Everlund]] · [[Waterdeep]] · [[Mirabar]] · [[Yartar]] · **our bastion** · "and others"
 - **Not connected:** [[Other Locations#Neverwinter|Neverwinter]] *(closed off because of **Neverember**)* · [[Other Locations#Baldur's Gate|Baldur's Gate]]
 
 > The overland speeds below still govern anywhere **off** the network — which currently includes **every [[Ulfgardian Mounds|mound]] we still need.** S69's trip to Stone Stand was **on foot.**

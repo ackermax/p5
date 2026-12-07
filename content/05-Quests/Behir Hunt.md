@@ -12,7 +12,7 @@ giver: Harshnag / circumstances
 
 - ✅ Harshnag was located near [[Goldenfields]]
 - ✅ He's been seen aiding merchants beset by ogres
-- ✅ He spoke with priests of [[Chauntea|Chauntea]] at Goldenfields before departing into the northern woods
+- ✅ He spoke with priests of [[Items and References#Deities / Higher Powers|Chauntea]] at Goldenfields before departing into the northern woods
 - ⏳ We are **meeting up with [[Harshnag]] again in three months**
 - ⏳ He is currently traveling to **[[Krowen Valharrow]]** in [[Everlund]]
 

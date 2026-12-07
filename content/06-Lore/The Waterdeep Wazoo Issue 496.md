@@ -100,7 +100,7 @@ Worth knowing — if the party ever needs hirelings or NPC backup for a conteste
 
 ### FOUND!
 
-> Dog found near the docks yard, it has a tag with the name **"King"**, currently at **[[Bloody Fist Tavern]]**, reward expected.
+> Dog found near the docks yard, it has a tag with the name **"King"**, currently at **[[Waterdeep#Key Places|Bloody Fist Tavern]]**, reward expected.
 
 **This ad started the rescue trail for [[King]].**
 

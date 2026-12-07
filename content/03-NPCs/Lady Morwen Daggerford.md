@@ -33,7 +33,7 @@ Her **Chamberlain Gregor** is a kind-of chief-of-staff; the guard considers him 
 ## Connections / Background
 
 - Sent the party to deal with **Hill Giants** — that's why Daggerford called us initially
-- [[Other Locations|Nightstone]] is part of Daggerford — was attacked by the [[Black Network]]; [[Velrosa Nandar]], lady of Nightstone, died in the attack
+- [[Other Locations|Nightstone]] is part of Daggerford — was attacked by the [[Black Network]]; [[Minor Contacts#Daggerford / Nightstone|Velrosa Nandar]], lady of Nightstone, died in the attack
 - **Reinforcement requests for Daggerford** went to:
   - **[[Phandalin]]** — no friends there
   - **[[Other Locations|Longsaddle]]** — looking for **Cynthia**

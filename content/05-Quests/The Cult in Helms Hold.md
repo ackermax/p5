@@ -6,7 +6,7 @@ giver: Javen Tarmikos
 
 # The Cult in Helm's Hold
 
-> **Given by:** **Javen Tarmikos** (Commander, [[Order of the Gilded Eyes]])
+> **Given by:** **Javen Tarmikos** (Commander, [[Factions#Order of the Gilded Eye|Order of the Gilded Eyes]])
 > **Status:** Active
 > **Location:** [[Helm's Hold]]
 
@@ -17,8 +17,8 @@ Defeat a cult operating in or around [[Helm's Hold]]. Tarmikos will speak with u
 ## What We Know
 
 - A **spell outbreak** on the road from Helm's Hold to [[Thundertree]] may be related
-- The [[Order of the Gilded Eyes]] broke away from the [[Order of the Gauntlet]] — they have their own agenda
-- [[The Watcher]] is the local god — cult is likely opposed to that faith
+- The [[Factions#Order of the Gilded Eye|Order of the Gilded Eyes]] broke away from the [[Order of the Gauntlet]] — they have their own agenda
+- [[Items and References#Deities / Higher Powers|The Watcher]] is the local god — cult is likely opposed to that faith
 
 ## Open Questions
 

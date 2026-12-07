@@ -32,7 +32,7 @@ session-number: 59 - Jaak
 			- Second thing, looking for able-bodied person to go on a mission, connected to a new group called the C [[Cult of Cyric|Cult of C]].
 			- Going to the town of Yartar in three days to find cult of C.
 	- Xanathar requires the death of someone. Someone getting in his way.
-		- [[Captain Hawkwinter]] is the one getting in his way that Xanathar wants to kill.
+		- [[Commander Hawkwinter|Captain Hawkwinter]] is the one getting in his way that Xanathar wants to kill.
 - cult of c, risen from ashes, they are lookimg for merch, poisons and such, trying something big, heading to Yartar,
 
 ## NPCs Met

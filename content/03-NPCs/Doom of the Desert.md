@@ -27,5 +27,5 @@ race: Blue Dragon (lightning)
 ## Open Questions
 
 - Why is she hunting Zephyros specifically?
-- Connection to [[Cult of the Dragon]] or [[Tiamat]]'s reawakening?
+- Connection to [[Cult of the Dragon]] or [[Items and References#Deities / Higher Powers|Tiamat]]'s reawakening?
 - Connection to [[Klauth]] (also among the mightiest active dragons)?

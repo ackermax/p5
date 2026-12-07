@@ -15,7 +15,7 @@ It's quiet, not catastrophic. No fireballs in the sky. Most ordinary people have
 ## Why It Matters For This Campaign
 
 - **The collapse of [[The Ordening]]** happens during the age of mortals — these may not be unrelated. The cosmic hierarchies (giant *and* divine) are loosening at once.
-- **[[Cult of the Dragon]] active again, [[Tiamat]] active again, bands of dragons** — divine-tier evils stirring as if they sense an opening
+- **[[Cult of the Dragon]] active again, [[Items and References#Deities / Higher Powers|Tiamat]] active again, bands of dragons** — divine-tier evils stirring as if they sense an opening
 - **[[Cult of Cyric]] ascendant** — Cyric is the Dark Sun, god of murder and lies; if the gods are weaker, his cult's earthly operations may matter more
 - **[[Cult of the Dragon|The Cult of the Dragon's "grand thing"]]** is plausibly an attempt to capitalize on divine weakness
 - **[[Jaaks Celestial War|Jaak's kidnapper "wants ascension"]]** — *ascension to godhood* is something a mortal might actually attempt during an age of mortals. The Second Sundering is the doctrinal opening for that.
@@ -23,7 +23,7 @@ It's quiet, not catastrophic. No fireballs in the sky. Most ordinary people have
 ## Other Crises Of The Age
 
 - **[[Cult of the Dragon]] active again**
-- **[[Tiamat]] active again**, bands of dragons emerging
+- **[[Items and References#Deities / Higher Powers|Tiamat]] active again**, bands of dragons emerging
 - **Troubles in [[Other Locations|Elturel]]** — and ultimately the entire town **vanished**, sunk into **Avernus** per other notes
 - **Troubles with the Thai theocracy** (Thay — the Red Wizards)
 - **[[Lords Alliance|Lord's Alliance]] and [[Other Locations|Order of the Gauntlet]] have their hands full**

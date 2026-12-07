@@ -14,5 +14,5 @@ class: Ranger
 
 ## Notes
 
-- Traveled with the loner stone giant **[[Stonadar]]** who settled around the [[Ice Peak]]
+- Traveled with the loner stone giant **[[Stonadar]]** who settled around the [[Other Locations#Ice Peak|Ice Peak]]
 - One of our best contacts in [[Goldenfields]]

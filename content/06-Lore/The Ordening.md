@@ -35,6 +35,6 @@ Find Hekaton. Reinstate him. End the war. See [[Find Hekaton]].
 
 ## Related History
 
-- **[[Gurt]]** — once one of the strongest giants ever; a frost giant defeated by humans. Sworn enemy of **Ulfguard**. They killed each other in final combat, and **Ulfguard became the god of strength**.
+- **[[Minor Contacts#Giants Of Note (Beyond The Big Players)|Gurt]]** — once one of the strongest giants ever; a frost giant defeated by humans. Sworn enemy of **Ulfguard**. They killed each other in final combat, and **Ulfguard became the god of strength**.
 - **[[Vonindod]]** — the adamantine colossus the fire giants built to fight dragons. It went wrong. Giants banded together to destroy it. Fire giants **may be rebuilding it**.
 - **[[Ulfgardian Mounds|Ulfgardians]]** — barbarian clans descended from Ulfguard's followers. Watch over against the giants.

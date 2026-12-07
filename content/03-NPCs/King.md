@@ -19,7 +19,7 @@ King's **family was killed by "large two-legs."** He joined the party for a whil
 A regrettable chapter:
 
 1. The **Order of the Kraken** ended up with King and **sold him to the gambling den** in [[Waterdeep]] for 35 gp
-2. [[The Waterdeep Wazoo Issue 496|The Wazoo]]'s "FOUND!" ad reported a dog named King at the **[[Bloody Fist Tavern]]** — that's how we picked up the trail
+2. [[The Waterdeep Wazoo Issue 496|The Wazoo]]'s "FOUND!" ad reported a dog named King at the **[[Waterdeep#Key Places|Bloody Fist Tavern]]** — that's how we picked up the trail
 3. We went to the Bloody Fist and found the **Order of the Kraken** still there — they admitted they'd sold King to the gambling den **the day before we arrived**
 4. We tracked him to the gambling den and **rescued him**
 

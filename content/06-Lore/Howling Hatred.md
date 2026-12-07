@@ -18,7 +18,7 @@ The Sword Coast right now has at least these cults active simultaneously:
 - [[Cult of the Dragon]] (largest, hidden, "grand thing")
 - [[Cult of Cyric]] (active, Estelle/Jaak personal arc)
 - **Howling Hatred** (Elemental Evil — air)
-- *Possibly:* the **fake servants of [[Bahamut]]** we fought in [[Other Locations|Kryptgarden Forest]]
+- *Possibly:* the **fake servants of [[Items and References#Deities / Higher Powers|Bahamut]]** we fought in [[Other Locations|Kryptgarden Forest]]
 
 If even two of these are coordinating, the Sword Coast is in worse shape than the [[Lords Alliance|Lord's Alliance]] thinks. **A cult looking for allies is the kind of cult that finds them.**
 

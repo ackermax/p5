@@ -21,14 +21,14 @@ session-number: 67 - Jaak
 	- The lumberjacks reported apparitions.
 	- Since the lumberjacks stopped working, a week ago or so.
 	- Apparitions were strange looking humans with wings.
-	- [[Wallace]] is the name of the fellow who charged us to park our ship
+	- [[Minor Contacts#Everlund — The Northeast Forest|Wallace]] is the name of the fellow who charged us to park our ship
 - Georgie, a lumberjack.
 	- A little over a week.
 	- Saw apparitions. A spot in the forest, a round strange unnatural hill. Full of foliage. Slim humanoid, strange robes, decrepit wings, feathery wings, some missing. A haunted face, sunken eyes, seemed sad. They were spectral.
 	- Appeared during the afternoon.
 	- Estelle approached the mound
 	- The ghosts are Asimaar.
-		- [[Altariar]] last of the aasimar at this base.
+		- [[Althariel|Altariar]] last of the aasimar at this base.
 - 
 
 ## NPCs Met

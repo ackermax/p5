@@ -109,7 +109,7 @@ Met during [[The Everlund Apparitions]] *(S67–S68)*. See [[Aasimar Temple|the 
 
 ## Servants Of Bahamut (False)
 
-- We met "servants of [[Bahamut]]" in [[Other Locations|Kryptgarden Forest]] wearing white robes with platinum dragons — they were **actually evil**, just hiding behind Bahamut iconography. Encountered while investigating with the **Through&True investigative team** (gold thief case).
+- We met "servants of [[Items and References#Deities / Higher Powers|Bahamut]]" in [[Other Locations|Kryptgarden Forest]] wearing white robes with platinum dragons — they were **actually evil**, just hiding behind Bahamut iconography. Encountered while investigating with the **Through&True investigative team** (gold thief case).
 
 ## Order of the Kraken
 
@@ -119,15 +119,16 @@ Met during [[The Everlund Apparitions]] *(S67–S68)*. See [[Aasimar Temple|the 
 
 ## Quests Pre-Hooked But Unstarted
 
-- **[[Tsernoth]]** — in [[Other Locations|Iriaebor]]; holds [[Bowgentle]]'s spellbook (per [[Agatha]])
-- **[[Bowgentle]]** — legendary spellcaster whose book we're hunting
-- **[[Jaheira]]** — Harper hero in Baldur's Gate; took down the Cult of Bhaal there
+- **Tsernoth** — in [[Other Locations|Iriaebor]]; holds Bowgentle's spellbook (per [[Agatha]])
+- **Bowgentle** — legendary spellcaster whose book we're hunting
+- **Jaheira** — Harper hero in Baldur's Gate; took down the Cult of Bhaal there
 
 ## Ulfgardian Chieftains
 
 See [[Ulfgardian Mounds]] for full context.
-- **Syken Nightblaze** — daughter of the slain Gray Wolves leader, trying to claim chieftainship
-- **[[Ojin Voninsdottir]]** — cold, heartless, old. Leader of the Black Ravens at Raven Rock. **Do NOT kill.** **Met S79; sent us after the monster on the mountain. S80: we killed a white dragon up there, and think it was the one.** *Promoted to her own file.*
+- **[[Envir Nightblaze]]** *("Syken Nightblaze" in our old notes; assumed the same woman)* — daughter of the slain Gray Wolves leader; **claimed the chieftainship by blood and lost it to [[Interitus]] in a trial by combat (S81).** *Promoted to her own file.*
+- **[[Interitus]]** — **chieftain of the Gray Wolves since S81**, won by trial by combat. *(Has his own file.)*
+- **[[Ojin Voninsdottir]]** — cold, heartless, old. Leader of the Black Ravens at Raven Rock. **Do NOT kill.** **Met S79; sent us after the monster on the mountain. S80: we killed a white dragon up there. S81: she congratulated us and gave us the Ravens' relic, a necklace.** *Promoted to her own file.*
 - **Warmblood** — brutal chieftain of the Great Worm tribe
 - **[[Arnzan Vashk]]** — chieftain of the Sky Ponies; **cured and allied (S66)**. *Promoted to his own file.*
 - **Harthulk Hornspea** — great chief of the Thunder Beast tribe, **never defeated**. **Not seen at Morgur's Mound (S78–S79)**, even after we took its relic

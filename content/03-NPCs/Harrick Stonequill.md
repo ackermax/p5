@@ -7,7 +7,7 @@ faction: Candlekeep
 
 # Harrick Stonequill
 
-> **Title:** Giant-Lore Specialist, member of [[Candlekeep]]
+> **Title:** Giant-Lore Specialist, member of [[Other Locations#Candlekeep|Candlekeep]]
 > **Currently:** Went to [[Other Locations#Neverwinter|Neverwinter]], may be back
 > **Disposition:** Cooperative
 

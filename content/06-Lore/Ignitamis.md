@@ -43,6 +43,7 @@ status: active
 - **S70 — [[Ulfgardian Mounds|Stone Stand]] → [[Ulfgardian Mounds|Flint Rock]] → [[Yartar]].** Loaded the **100 lb giant's skull** aboard and flew the leg the ship couldn't afford in S69. At Yartar, **handed over for fuel and repairs.**
 - **S78 — [[Yartar]] → [[Phandalin]] → [[Ulfgardian Mounds#Morgur's Mound|Morgur's Mound]]:** **back aboard after the gnome's work**, with **the items the guards had been holding**. Home to the manor, then out to the Thunder Beast mound, **parked nearby while we walked in.** **The bill, and how much range the tank had, aren't recorded.**
 - **S79 — [[Ulfgardian Mounds#Morgur's Mound|Morgur's Mound]] → [[Ulfgardian Mounds#Raven Rock|Raven Rock]]:** **flew out with the gold tooth relic and a thunder beast skull** Gotrek brought aboard. *(Where it's parked at Raven Rock isn't recorded.)*
+- **S81 — [[Ulfgardian Mounds#Raven Rock|Raven Rock]] → [[Mirabar]]:** [[Interitus]] **handed over the Gray Wolf relic at the airship**, and **we left some of the hoard items aboard** before continuing to Mirabar. **The ship is parked outside [[Mirabar]], with [[Harshnag]] watching over it** *(confirmed)*.
 - **S66 — [[Ulfgardian Mounds|One Stone]] → [[Everlund]] → back:** carried the dying chieftain **[[Arnzan Vashk]]** to Everlund to be cured, then home again. **The ship is why that rescue was possible at all** — and why we could then return him and ask for the relic in person.
 
 ## What It Carries
@@ -50,6 +51,7 @@ status: active
 - The **[[Stronmaus]] statue** — [[Harrick Stonequill]]'s students loaded it aboard (S57)
 - Our accumulated relics and loot — see [[Gather Ulfgardian Relics]] and [[Items and References]]
 - **A thunder beast skull** *(S79)* — [[Gotrek Runehammer|Gotrek]] took it from Morgur's Mound **to leave on the ship**
+- **Some of the white dragon's hoard items** *(S81)* — left aboard before Mirabar; which ones isn't recorded
 
 ## Open Questions
 

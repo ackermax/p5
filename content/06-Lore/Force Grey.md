@@ -8,11 +8,11 @@ tags: [lore, faction, ally]
 
 ## Known Roster
 
-- **[[Harshnag]]** — frost giant, hunting giants and the salamander/Behir
+- **[[Harshnag]]** — frost giant, hunting giants and the salamander/Behir. **S81: waiting for us outside [[Mirabar]] to go up the mountain**
 - **[[Thomas]]** — kobold; runs an underground network in the [[Waterdeep]] sewers with a guild ally
 - **[[Lady Morwen Daggerford]]** — woman fighter, Duchess of Daggerford
 - **Marlis** — human man who resembles a yeti
-- **[[Interitus]]** — werewolf, "the black wolf," wolf guardian of the gray wolf tribe ([[Ulfgardian Mounds]] connection). **S79: we believe the Gray Wolves have turned on him and want his head**
+- **[[Interitus]]** — werewolf, "the black wolf," wolf guardian of the gray wolf tribe ([[Ulfgardian Mounds]] connection). **S79: we believed the Gray Wolves had turned on him. S81: he won the tribe by trial by combat and is now its chieftain**; he and the Gray Wolves **will fight with us at the end if needed**
 
 > *Marlis is also the name of the proprietor of an inn ([[Goldenfields]] arc) — different Marlis, presumably. Confirm with DM.*
 

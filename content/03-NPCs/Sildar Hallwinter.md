@@ -23,7 +23,7 @@ A retired knight of the **Griffin Army** (Verdants of the [[Lords Alliance|Lord'
 
 ## What He's Been Doing
 
-- **Looking for [[Iarno Albrek]]** — initially missing; turned out to be **[[Glasstaff]]**, who led [[The Red Brands]]. Resolved.
+- **Looking for [[Iarno Albrek]]** — initially missing; turned out to be **[[Iarno Albrek|Glasstaff]]**, who led [[The Red Brands]]. Resolved.
 - **Writing the [[Lords Alliance|Lord's Alliance]] looking for [[Gundren Rockseeker]]** — also resolved.
 - **Gathering info about [[Gotrek Runehammer]]'s brother** — open thread, no update yet.
 

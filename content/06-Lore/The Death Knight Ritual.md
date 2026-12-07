@@ -4,7 +4,7 @@ tags: [lore, completed, cult-of-cyric]
 
 # The Death Knight Ritual
 
-> Necromancer's journal recovered after the party killed him in [[Kryptgarden Forest]]. Cult of Cyric operation — confirmed by content. **The party stopped this before completion.**
+> Necromancer's journal recovered after the party killed him in [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]]. Cult of Cyric operation — confirmed by content. **The party stopped this before completion.**
 
 ## The Necromancer's Plan
 
@@ -13,7 +13,7 @@ tags: [lore, completed, cult-of-cyric]
 The necromancer aimed to forge a **Death Knight** — not the usual cheap kind, but one anchored by hundreds of bound souls. To do this he needed:
 - A **body worthy** — battle-hardened, not a common corpse
 - **Souls in bulk** — dozens to hundreds, suppressed and stripped of identity, woven into a single obedient force
-- **A lair beyond scrutiny** — a forgotten mausoleum in [[Kryptgarden Forest]]
+- **A lair beyond scrutiny** — a forgotten mausoleum in [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]]
 - **A steady supply of victims** — the **Triboar–Red Larch road** corridor (Dessarin road traffic)
 
 ## Where We Found It
@@ -54,7 +54,7 @@ Souls must serve as that anchor. Not one, nor a handful. Dozens. Hundreds. Bound
 I will require a place to work unseen, far from scrutiny, where the screams of the living and the whispers of the dead will go unheard.
 
 ### Entry III — The Lair
-I have found such a place deep within the [[Kryptgarden Forest]]—a forgotten mausoleum, ancient and neglected, its purpose long abandoned. The stone still stands firm, and the earth beneath it is heavy with death.
+I have found such a place deep within the [[Other Locations#Kryptgarden Forest|Kryptgarden Forest]]—a forgotten mausoleum, ancient and neglected, its purpose long abandoned. The stone still stands firm, and the earth beneath it is heavy with death.
 
 My undead servants have labored without rest. They have cleared collapsed corridors, reinforced chambers with bone and mortar, and sealed entrances that once welcomed mourners. The air is thick with death, and the walls remember every corpse laid within them.
 

@@ -43,6 +43,10 @@ faction: Masked Ones (followers of Memnor)
 - Follows **[[Memnor]]** (the "Masked Ones") — evil-aligned cloud giant faction
 - Compare with [[Mulara and Nimbolo]] — also cloud giants holding a Memnor statue but with a more scholarly bent
 
+## Being Tracked *(S81)*
+
+- **We asked [[Interitus]], now chieftain of the Gray Wolves, for help tracking her down. He agreed, and promised to send people out to track her for us.** No word back yet.
+
 ## Open Questions
 
 - **What is she on the verge of?** Some link to [[Hekaton]]'s disappearance? An artifact tied to the [[The Ordening|Ordening]]? A path to ascension during the age of mortals?

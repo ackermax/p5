@@ -62,5 +62,5 @@ This is no longer just "Jaak's backstory mystery." Someone is **actively trying 
 - **✅ [[The Everlund Apparitions]]** *(S67–S68)* — **a mound full of dead aasimar.** Jaak's heritage made the spectrals stand down; then **[[Althariel]]** himself gave us the answers above. **Site cleared, the Angel killed.** The war Althariel was fighting was against **[[The Angel|a prisoner from another dimension]]** — not obviously Jaak's celestial war, **but ask.**
 - **[[Blood of the Ancients]]** *(new, S68)* — the lore page for the bloodline. **[[Estelle Moonglow Platinum|Estelle]] is in this now too.**
 - **Planar travel / Mount Celestia / the Outer Planes** — Jaak's origin
-- **[[Milil]]** — "played us a song, seemed like a God"; Jaak claims he might be his dad (Jaak claims this about a lot of people)
+- **[[Items and References#Deities / Higher Powers|Milil]]** — "played us a song, seemed like a God"; Jaak claims he might be his dad (Jaak claims this about a lot of people)
 - **[[The Black Sun Watchers]]** — the "we are watching" thread; angels-and-demons-watching is *literally* the imagery

@@ -14,7 +14,7 @@ tags: [lore, faction, antagonist]
 - **Recruiting in isolated settlements and among desperate populations**
 - **Specifically targeting children and the young/impressionable** — "recruiters often prey upon the young and impressionable"
 - **Seeking ancient dragons and dark powers**
-- **[[Tiamat]] is active again** per the same intel
+- **[[Items and References#Deities / Higher Powers|Tiamat]] is active again** per the same intel
 - **Bands of dragons** emerging — see [[Doom of the Desert]]
 - **[[Other Locations|Elturel]] vanished into Avernus** — the most extreme manifestation of cosmic-evil activity on the Sword Coast in living memory
 - Connected to **[[Other Locations|Alturel]]** (same town, alternative spelling in our notes) — sank into **Avernus**

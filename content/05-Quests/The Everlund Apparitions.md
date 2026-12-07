@@ -48,7 +48,7 @@ Investigate **ghostly apparitions northeast of [[Everlund]]** and **find out wha
 We reported to [[Krowen Valharrow]] at [[Moongleam Tower]], and the **"very valuable" reward turned out to be access** — not an item.
 
 - **The [[Harpers|Harper]] teleportation-circle network**, including **a circle installed in our own [[Phandalin|bastion]]** *(it will take materials)*, with **[[Droop]] as our resident mage / circle attendant**
-- **Connected:** [[Everlund]], [[Waterdeep]], **[[Other Locations#Mirabar|Mirabar]]**, [[Yartar]], **our bastion**, "and others"
+- **Connected:** [[Everlund]], [[Waterdeep]], **[[Mirabar]]**, [[Yartar]], **our bastion**, "and others"
 - **Not connected:** **[[Other Locations#Neverwinter|Neverwinter]]** — closed off **because of Neverember** *(confirmed; Jaak writes it "Never-ember")* — and **[[Other Locations#Baldur's Gate|Baldur's Gate]]**
 - **Cost:** **500 gp in diamond dust** to move **6 people**, and **the attendant has to be present**
 - **Secret:** only **Bright Candles and High Harpers** know the network exists

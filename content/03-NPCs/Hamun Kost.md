@@ -23,4 +23,4 @@ Searching for **the name of the builder of [[Old Owl Well]]**. He gave us a **sp
 
 - Why does he need that name? Necromantic ritual? Identification of a tomb?
 - Red Wizards rarely want what they say they want.
-- [[Old Owl Well]] connects to the [[Underdark]] and shows signs of a [[giant spider]] presence and underground movement.
+- [[Old Owl Well]] connects to the [[Other Locations#Underdark|Underdark]] and shows signs of a giant spider presence and underground movement.

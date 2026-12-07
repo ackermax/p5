@@ -10,7 +10,7 @@ type: ruin
 
 ## Notable NPCs
 
-- **[[Hamun Kost]]** — Red Mage of Thay; was searching for the **journal of [[Dresina]]**, the woman who wrote about the tower. **We found Dresina's journal** — open thread on whether we've handed it over yet.
+- **[[Hamun Kost]]** — Red Mage of Thay; was searching for the **journal of Dresina**, the woman who wrote about the tower. **We found Dresina's journal** — open thread on whether we've handed it over yet.
 
 ## Discoveries
 
@@ -24,5 +24,5 @@ The notes confirm **the undead creatures that attacked us on the road came from 
 
 ## Open Threads
 
-- **Hand off [[Dresina]]'s journal to [[Hamun Kost]]** (or not — decide based on what we want from him)
+- **Hand off Dresina's journal to [[Hamun Kost]]** (or not — decide based on what we want from him)
 - What's still moving underground after the necromancer's death? Drow? Different cult? Pure coincidence?

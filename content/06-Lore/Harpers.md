@@ -20,7 +20,7 @@ tags: [lore, faction, ally]
 
 | | |
 |---|---|
-| **Connected** | [[Everlund]] · [[Waterdeep]] · **[[Other Locations#Mirabar|Mirabar]]** · [[Yartar]] · **our bastion** · "and others" |
+| **Connected** | [[Everlund]] · [[Waterdeep]] · **[[Mirabar]]** · [[Yartar]] · **our bastion** · "and others" |
 | **Not connected** | **[[Other Locations#Neverwinter|Neverwinter]]** — closed off **because of Neverember** *(confirmed; Jaak writes "Never-ember")* · **[[Other Locations#Baldur's Gate|Baldur's Gate]]** |
 | **Cost per use** | **500 gp in diamond dust**, moving **6 people** |
 | **Requirement** | **the attendant must be present** |
@@ -37,7 +37,7 @@ tags: [lore, faction, ally]
 ## Known Members & Contacts
 
 - **[[Sister Garaele]]** — at the **Shrine of Luck** in [[Phandalin]]; openly confirmed Harper. Praying to Lady Tymora.
-- **[[Jaheira]]** — based in **Baldur's Gate**; helped defeat the **Cult of Bhaal** there; still doing Harper work
+- **[[Minor Contacts#Quests Pre-Hooked But Unstarted|Jaheira]]** — based in **Baldur's Gate**; helped defeat the **Cult of Bhaal** there; still doing Harper work
 - **[[Krowen Valharrow]]** — Archmage of Silverymoon, "Watcher of the Silver Marches" — **confirmed a HIGH HARPER (S66)**, and holds **[[Moongleam Tower]]** outside [[Everlund]]. The highest-ranking Harper we've met face to face. **He wants to speak with [[Jaak Greye]] and [[Estelle Moonglow Platinum]] "as a High Harper, not as an archmage"** once we finish [[The Everlund Apparitions]]. **S69: he paid out [[The Everlund Apparitions]] with *access* — he promoted Jaak and Estelle to Bright Candles and introduced us to the teleportation circles** (above), including one for our own bastion.
 - **[[Laeral Silverhand]]** — much more connected to Harpers than publicly admitted; should be asked
 - **[[Ilin Cotton]]** — **confirmed Harper** (session 56); was investigating the [[Cult of Cyric]] before he was discovered. Currently missing — last seen at [[Tavern Misty Beard]] in [[Waterdeep]]. See [[Find Ilin Cotton]].

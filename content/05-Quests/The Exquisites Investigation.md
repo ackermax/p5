@@ -24,7 +24,7 @@ status: partially resolved
 
 The party freed the underground prisoners, but the operation extends beyond the circus itself:
 - **The Beliard cell** — see [[The Beliard Mystery]]; the note "the girl will be enough" suggests the circus operation continues to **deliver faces** to other cells
-- **[[Andressa]] (the fortune teller doppelganger) in Waterdeep** — same operation? Different one?
+- **[[Minor Contacts#Waterdeep|Andressa]] (the fortune teller doppelganger) in Waterdeep** — same operation? Different one?
 - The recipient of the Beliard note has not been identified
 
 ## ⭐ It Was The Cult's (Session 73)
@@ -47,5 +47,5 @@ In the [[Cult of Cyric]]'s dungeon under [[Yartar]], **[[Ilin Cotton]]** said he
 - ⬜ **Where did the children taken by the circus end up** before we broke it — and are any of them under [[Yartar]]?
 - ⬜ Track down the **note recipient** in Beliard
 - ⬜ Confront whatever has replaced **Alza** in Beliard
-- ⬜ Determine if [[Andressa]] is part of the same operation
+- ⬜ Determine if [[Minor Contacts#Waterdeep|Andressa]] is part of the same operation
 - ⬜ Investigate **Shalamar** (Alza's herb-gathering location, possibly the new lair)
