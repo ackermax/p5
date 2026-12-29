@@ -86,6 +86,11 @@ Shorter location notes. Promote any of these to their own file when content grow
 
 ### Longsaddle
 - Daggerford reinforcement target — **Cynthia** is there
+- **S82: [[Worvil Forkbeard|Weevil]] is somewhere on the Blackford Road or the road to Longsaddle**, per [[Malakar]]. See [[Find Worvil Forkbeard]].
+
+### Luskan
+- *(Var's S82 spelling: "bluskin")*
+- **The Cutlass** — a tavern. **Talk to the barkeep and ask for [[Malakar]].** That's where we're to send [[Worvil Forkbeard|Weevil]] *(S82)*. See [[Find Worvil Forkbeard]].
 
 ### Amphail
 - Daggerford reinforcement target — **Max** is there
@@ -95,6 +100,11 @@ Shorter location notes. Promote any of these to their own file when content grow
 
 ### The Aasimar Temple (working name)
 - **→ Promoted to its own note: [[Aasimar Temple]]** *(entered S67, **cleared S68**)*. The mound in the forest **northeast of [[Everlund]]**; site of [[The Everlund Apparitions]]. **Its true name is unknown.**
+
+### The Relic Site Above Mirabar (working name)
+- *(**Working name**: no true name yet. Rename when one surfaces.)*
+- **Up the mountain path behind [[Mirabar]].** We reached **its entrance** in S83, with [[Harshnag]], after **fighting air and ice elementals** on the climb.
+- **It looks like the place where we'll use the [[Gather Ulfgardian Relics|Ulfgardian relics]] to continue our quest.** That's our read; **what it is and what's inside aren't recorded.**
 
 ### Cardon's Hideout (working name)
 - *Working name: **Cardon's hideout** or **Cardon's bunker** — no real name yet (confirmed after S77). Var calls it "the facility." Rename when a real name surfaces.*

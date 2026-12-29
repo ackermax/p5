@@ -3,7 +3,7 @@ tags: [party]
 player: Mivillian
 class: Barbarian (Path of the Giant)
 race: Dwarf
-level: 8
+level: 9
 ---
 
 # Gotrek Runehammer
@@ -11,7 +11,7 @@ level: 8
 ![[Gotrek.png]]
 
 > **Player:** Mivillian
-> **Race / Class:** Dwarf Barbarian, **Path of the Giant** (Glory of the Giants) — Level 8
+> **Race / Class:** Dwarf Barbarian, **Path of the Giant** (Glory of the Giants) — Level 9
 > **Background:** **Giant Foundling**
 > **Languages:** Common, Dwarvish, Giant, Undercommon, Common Sign Language
 > **Affiliations:** [[Lords Alliance|Lord's Alliance]] — **Stingblade** (the third Alliance rank; promoted by [[Commander Hawkwinter]], [[Session 62 - Var - 2026-06-29|S62]], with items)
@@ -19,11 +19,14 @@ level: 8
 
 ## Combat Quick Reference
 
-- **HP:** ~85 (61 base + CON × 8 + Dwarven Toughness +1/level)
-- **AC:** ~13 (Unarmored Defense: 10 + DEX +1 + CON +2)
-- **Speed:** 30 ft | **Initiative:** +1
-- **Proficiency Bonus:** +3
-- **Stats:** STR 15, DEX 12, CON 14, INT 8, WIS 10, CHA 13
+*(Checked against his D&D Beyond sheet at level 9, 2026-12-16.)*
+
+- **HP:** ~104 (68 base + CON +3 × 9 + Dwarven Toughness +9)
+- **AC:** 14 (Unarmored Defense: 10 + DEX +1 + CON +3)
+- **Speed:** 40 ft (30 + Fast Movement, no heavy armor) | **Initiative:** +1, **with Advantage** (Feral Instinct)
+- **Proficiency Bonus:** +4
+- **New at 9: Brutal Strike.** When he attacks recklessly, he can give up Advantage on one attack; if it hits, it deals extra damage and adds **Forceful Blow** (pushes the target 15 ft) or **Hamstring Blow** (cuts its speed by 15 ft).
+- **Stats:** STR 18, DEX 12, CON 16, INT 8, WIS 10, CHA 13
 - **Equipped:** **Maul** (two-handed)
 - **Backup:** 4× Handaxe, 1× Greataxe
 - **Coin:** 15 gp

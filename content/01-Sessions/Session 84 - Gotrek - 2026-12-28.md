@@ -1,11 +1,11 @@
 ---
 tags:
   - session
-date: 2026-12-07
-session-number: 82 - Sir Joseph
+date: 2026-12-28
+session-number: 84 - Gotrek
 ---
 
-# Session 82 - Sir Joseph — 2026-12-07
+# Session 84 - Gotrek — 2026-12-28
 
 > **In-game date:**
 > **Location:** [[]]

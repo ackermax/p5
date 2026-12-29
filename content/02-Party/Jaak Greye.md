@@ -3,7 +3,7 @@ tags: [party]
 player: Adawgm
 class: Bard (College of Glamour)
 race: Aasimar
-level: 8
+level: 9
 ---
 
 # Jaak Greye
@@ -11,18 +11,29 @@ level: 8
 ![[Jaak.png]]
 
 > **Player:** Adawgm
-> **Race / Class:** Aasimar Bard — **College of Glamour** — Level 8
+> **Race / Class:** Aasimar Bard — **College of Glamour** — Level 9
 > **Background:** **Wayfarer**
 > **Languages:** Common, Elvish, Draconic
 > **Faction:** **[[Harpers]] — Bright Candle** *(2nd rank, promoted by [[Krowen Valharrow]], S69)*
+> **D&D Beyond:** https://www.dndbeyond.com/characters/137129438
 
 ## Combat Quick Reference
 
-- **HP:** ~51 (43 base + CON over 8 levels)
-- **AC:** ~12 (Leather + DEX +1)
-- **Speed:** 30 ft | **Initiative:** +1
-- **Proficiency Bonus:** +3
-- **Stats:** STR 10, DEX 13, CON 12, INT 8, WIS 14, CHA 15
+*(Checked against his D&D Beyond sheet at level 9, 2026-12-16.)*
+
+- **HP:** ~57 (48 base + CON +1 × 9)
+- **AC:** 13 (Leather 11 + DEX +2)
+- **Speed:** 30 ft | **Initiative:** +2
+- **Proficiency Bonus:** +4
+- **Stats:** STR 10, DEX 14, CON 12, INT 8, WIS 16, CHA 18
+- **Bardic Inspiration:** d8, 4 per rest | **Lucky:** 4 points | **Healing Hands:** 4d4, once per long rest
+- **Spellcasting (CHA):** save DC 16, spell attack +8 | slots 4 / 3 / 3 / 3 / 1
+  - **Cantrips:** Vicious Mockery, Friends, Prestidigitation; Light *(aasimar)*
+  - **Prepared:** Disguise Self, Cure Wounds, Healing Word *(1st)*; Aid, Cloud of Daggers, Enthrall *(2nd)*; Major Image, Tongues, Sending, Mass Healing Word, Dispel Magic *(3rd)*; Dimension Door, Backlash *(4th)*; Greater Restoration *(5th)*
+  - **Always prepared (Glamour):** Charm Person, Command, Mirror Image
+  - **Fey Touched:** Misty Step, Silvery Barbs
+  - **From the Fochlucan Bandore:** Entangle, Faerie Fire, Fly, Invisibility, Levitate, Protection from Evil and Good, Shillelagh, Speak with Animals
+- **New at 9:** Expertise in **Insight** and **Deception**.
 - **Equipped weapons:** **Fochlucan Bandore** (legendary bard instrument), **Sword of Heavens** *(new, S68)*, 4× Dagger
 - **Coin:** 25 gp
 

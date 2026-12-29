@@ -68,6 +68,12 @@ Met during [[The Everlund Apparitions]] *(S67–S68)*. See [[Aasimar Temple|the 
 - *(S71 — **[[Xolkin]]** the card player, **[[Garambitio]]** of Through and Through Investigators, and **[[Joanne]]** of One Foot in the Boot have their own files.)*
 - **The warner at Through and Through** *(S71)* — **told us on the side that we were in danger.** Unnamed; not recorded who.
 
+## Mirabar
+
+- **Thomak Rough-Iron** — [[Jaak Greye|Jaak]] met him in S82. **Who he is, and where we met him, isn't recorded.** *(Not [[Malakar]], who has his own file.)*
+- **The shop owner** — **we left "our basilisk" with them** *(S82, Jaak's words)*. Unnamed; which shop isn't recorded.
+- **The mining office** — in the undercity; **sent us into the mines after the creatures they'd been seeing** *(S82)*. Nobody named.
+
 ## Beliard / Eastern Sword Coast
 
 - **Alhaer Mhilshoun** — informant on the [[The Beliard Mystery|Beliard disappearances]]; well-disliked

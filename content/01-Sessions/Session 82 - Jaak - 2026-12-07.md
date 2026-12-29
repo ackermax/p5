@@ -16,12 +16,13 @@ session-number: 82 - Jaak
 
 ## Key Events
 
--
+- Finished clearing the basilisks out of the mine.
+- Leaving our basilisk with the shop owner in mirabar.
 -
 
 ## NPCs Met
 
-- [[]] —
+- [[]] — Thomak Rough-Iron
 
 ## Places Visited
 

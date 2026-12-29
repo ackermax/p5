@@ -3,7 +3,7 @@ tags: [party]
 player: DB89
 class: Ranger (Hunter)
 race: Human
-level: 8
+level: 9
 ---
 
 # Sir Joseph Gordon Die Hard
@@ -11,19 +11,25 @@ level: 8
 ![[Joseph.jpeg]]
 
 > **Player:** DB89
-> **Race / Class:** Human Ranger — **Hunter conclave** — Level 8
+> **Race / Class:** Human Ranger — **Hunter conclave** — Level 9
 > **Background:** **Soldier**
 > **Languages:** Common, Dwarvish, Elvish, Draconic, Orc
 > **Affiliations:** [[Lords Alliance|The Lord's Alliance]] — **Stingblade** (the third Alliance rank; promoted by [[Commander Hawkwinter]], [[Session 62 - Var - 2026-06-29|S62]], with items)
 > **Sworn enemies:** **Orcs**
+> **D&D Beyond:** https://www.dndbeyond.com/characters/137129682
 
 ## Combat Quick Reference
 
-- **HP:** ~60 (52 base + CON over 8 levels)
-- **AC:** ~14 (Studded Leather + DEX +2) — has **Shield Master** feat, so likely runs with a shield when appropriate
-- **Speed:** 30 ft | **Initiative:** +2
-- **Proficiency Bonus:** +3
-- **Stats:** STR 15, DEX 14, CON 13, INT 8, WIS 12, CHA 10
+*(Checked against his D&D Beyond sheet at level 9, 2026-12-16.)*
+
+- **HP:** ~76 (58 base + CON +2 × 9)
+- **AC:** 16 (Studded Leather 12 + DEX +3, +1 Defense fighting style); has **Shield Master**, but no shield on the sheet
+- **Speed:** 40 ft, plus climb and swim 40 ft (Roving) | **Initiative:** +3
+- **Proficiency Bonus:** +4
+- **Stats:** STR 18, DEX 17, CON 14, INT 8, WIS 13, CHA 10
+- **Spellcasting (WIS):** save DC 13, spell attack +5 | slots 4 / 3 / 2 | **Hunter's Mark free 4× per long rest** (Favored Enemy)
+  - **Spells:** Cure Wounds, Entangle, Hail of Thorns, Hunter's Mark, Snare, Zephyr Strike *(1st)*; Find Traps *(2nd)*; Revivify *(3rd)*
+- **New at 9:** Expertise in **Perception** and **Persuasion**.
 - **Equipped weapons:** **Greatsword**, **Longbow** + Arrows
 - **Coin:** 25 gp
 

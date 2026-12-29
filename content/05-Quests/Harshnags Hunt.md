@@ -19,7 +19,8 @@ giver: Harshnag / circumstances
 - ⏳ Harshnag is currently traveling to **[[Krowen Valharrow]]** in [[Everlund]]
 - ❓ **S66: we were in Valharrow's tower and Harshnag never came up.** Our notes don't mention him one way or the other — whether he'd been and gone, hadn't arrived, or simply wasn't discussed is **unknown**. **Worth asking Valharrow when we return** for the post-ghost-job audience.
 - ✅ ~~We are **meeting up with Harshnag again in three months**~~ **Met S81, outside [[Mirabar]].** **His message: he'd finished his preparations early and would wait outside Mirabar until we were ready to go up the mountain.** On the road in, **we told him how many relics we have available** *(8 as of S81)*.
-- ⏳ **Next: up the mountain from [[Mirabar]] with Harshnag** — **we went into town to stock up first** *(S81)*
+- ✅ **Up the mountain from [[Mirabar]] with Harshnag** *(done S83: fought air and ice elementals, reached the entrance of what looks like the place where we'll use the relics; see [[Other Locations#The Relic Site Above Mirabar (working name)|the relic site]])* — **we went into town to stock up first** *(S81)*. **S82: camped the night with him** (he hunted with [[Gotrek Runehammer|Gotrek]] and [[Sir Joseph Gordon Die Hard|Sir Joseph]] and said they made a good team), **then spent the next day in Mirabar's undercity mines.**
+- ⏳ **Next: go in.** We're at the entrance *(S83)*.
 - ✅ **Gate cleared (S58):** [[Thomas]]'s alliance is now secured (see [[The Shanker Job]]), so the Harshnag/Hekaton conversation Thomas was holding back is unblocked
 
 ## What This Quest Connects To

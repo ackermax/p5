@@ -3,7 +3,7 @@ tags: [party]
 player: ackermax
 class: Sorcerer (Aberrant Mind)
 race: Human
-level: 8
+level: 9
 ---
 
 # Var Borgal
@@ -11,18 +11,19 @@ level: 8
 ![[Var.png]]
 
 > **Player:** ackermax
-> **Race / Class:** Human Aberrant Mind Sorcerer (Lvl 8)
+> **Race / Class:** Human Aberrant Mind Sorcerer (Lvl 9)
 > **Background:** Courtier
 > **Alignment:** Chaotic Neutral
 > **Languages:** Common, Draconic, Dwarvish, Elvish, Goblin
+> **D&D Beyond:** https://www.dndbeyond.com/characters/137129443
 
 ## Combat Quick Reference
 
-- **HP:** 50 | **AC:** 12 | **Speed:** 30 ft
+- **HP:** 56 | **AC:** 12 (15 with Mage Armor) | **Speed:** 30 ft
 - **Initiative:** +2
 - **Stats:** STR 8, DEX 14, CON 14, INT 12, WIS 10, CHA 18
-- **Saves (proficient):** CON +5, CHA +7
-- **Spell Save DC:** 15 | **Spell Attack:** +7
+- **Saves (proficient):** CON +6, CHA +8
+- **Spell Save DC:** 16 | **Spell Attack:** +8
 - **Resistances:** Psychic
 - **Advantage on saves vs:** Charmed, Frightened
 
@@ -59,14 +60,17 @@ The look on Cardon's face said it all. Var gathered what he could and stole away
 
 ## Key Spells Prepared
 
-- **Cantrips:** Message, Minor Illusion, Shocking Grasp, Chill Touch, Mind Sliver, Ray of Frost
-- **Psionic (always prepared):** Dissonant Whispers, Calm Emotions, Detect Thoughts, Sending, Evard's Black Tentacles
+*(Per his D&D Beyond sheet as last saved 2026-12-14, read in full 2026-12-16. Level 9 slots: 4/3/3/3/1. 14 prepared.)*
+
+- **Cantrips:** Message, Mind Sliver, Minor Illusion, Shocking Grasp, True Strike *(class)*; Chill Touch, Ray of Frost *(Magic Initiate)*
+- **Prepared:** Absorb Elements, Chromatic Orb, Mage Armor, Shield, Silvery Barbs *(1st)*; Enhance Ability, Misty Step *(2nd)*; Counterspell, Fireball, Hypnotic Pattern *(3rd)*; Banishment, Polymorph *(4th)*; **Hold Monster, Synaptic Static** *(5th, new at 9)*
+- **Psionic (always prepared):** Mind Sliver, Arms of Hadar, Dissonant Whispers, Calm Emotions, Detect Thoughts, Hunger of Hadar, Sending, Evard's Black Tentacles, Summon Aberration, **Rary's Telepathic Bond, Telekinesis** *(new at 9)*
+- **Magic Initiate (Wizard):** Silvery Barbs *(free once per long rest)*
 - **Shadow Touched (always prepared):** Disguise Self, Invisibility
-- **Notable picks:** Chaos Bolt, Counterspell, Fireball, Hypnotic Pattern, Polymorph, Banishment
 
 ## Sorcery Points & Features
 
-- **8 SP / Long Rest** | **2 Innate Sorcery uses / Long Rest** | **1 Sorcerous Restoration / Long Rest** (regain up to 4 SP on short rest)
+- **9 SP / Long Rest** | **2 Innate Sorcery uses / Long Rest** | **1 Sorcerous Restoration / Long Rest** (regain up to 4 SP on short rest)
 - **Metamagic known:** Quickened Spell, Subtle Spell
 - **Metamagic Adept:** Empowered Spell, Seeking Spell (+2 SP / Long Rest)
 - **Telepathic Speech:** Choose creature within 30 ft, telepathic link up to 4 miles, lasts 8 min

@@ -10,11 +10,11 @@ title: The Adventures of the Phandalin Five
 
 - **[[Home]]** — the campaign dashboard: active threads, factions, NPCs, places, sessions
 - **[[The Phandalin Five]]** — the party
-- **Latest session (81, 2026-11-30):** [[Session 81 - Var - 2026-11-30|Var]]
+- **Latest session (83, 2026-12-14):** [[Session 83 - Var - 2026-12-14|Var]] · **Next: Session 84, 2026-12-28** *(no session 12/21)*
 
-## 📖 Previously, in [[Mirabar]] — [[Session 81 - Var - 2026-11-30|Session 81]] (2026-11-30)
+## 📖 Previously, in the mountains above [[Mirabar]] — [[Session 83 - Var - 2026-12-14|Session 83]] (2026-12-14)
 
-**We hauled as much of the white dragon's gold as we could carry, plus its magic items and gems, back down to the Black Ravens, and [[Ojin Voninsdottir|Ojin]] gave us their relic, a necklace.** **At the Gray Wolves' meeting, [[Envir Nightblaze]] claimed the chieftainship by blood until [[Interitus]] came up the mountain to challenge her; we voted for a trial by combat, stayed neutral, and Interitus won.** **He's their chieftain now, calls us friends, gave us the Gray Wolf relic (a giant dragon bone), and is sending people to track [[Countess Sansuri]] for us, which puts us at [[Gather Ulfgardian Relics|8 relics in hand]].** **Outside [[Mirabar]], [[Harshnag]] was waiting to go up the mountain with us, as his message said, and we went into town to stock up first.** **[[Estelle Moonglow Platinum|Estelle]] mended the city's broken lift, which earned us 20 platinum and a debt from the Axe of Mirabar.** **At the Goblet and Gems, by a board with a 5,000 gold wanted poster for [[Worvil Forkbeard|Worvil "Weevil" Forkbeard]], a voice said they had an opportunity for us and asked us to sit and hear them out.**
+**We all leveled up to 9 at the start of the session.** **Then, with [[Harshnag]], we finally took the path up the mountain behind [[Mirabar]] and fought off air and ice elementals on the way.** **We made it to the entrance of what looks like the place where we'll use the [[Gather Ulfgardian Relics|Ulfgardian relics]] to continue our quest, and we have 8 of them (the [[Stronmaus]] statue is our last resort).** **We're standing at that entrance now.** **Still open from town: [[Malakar]]'s job to [[Find Worvil Forkbeard|find Weevil]] on the Blackford Road or the road to Longsaddle and send him to The Cutlass in Luskan, "our basilisk" with a Mirabar shop owner, and the Axe of Mirabar's debt.**
 
 ## The Party
 
@@ -26,8 +26,12 @@ title: The Adventures of the Phandalin Five
 
 ## What's Happening Now
 
-- **🗣️ "An opportunity for us"** *(new, S81)* — at **the Goblet and Gems** in [[Mirabar]], **a voice asked us to sit and hear them out.** **Cliffhanger**
-- **🏔️ [[Harshnag]] is waiting outside [[Mirabar]]** *(new, S81)* — **he finished his preparations early** and is waiting to **go up the mountain with us.** We told him **how many relics we have**, and **went into town to stock up first.** See [[Harshnags Hunt]]
+- **⭐ At the entrance** *(new, S83)* — **with [[Harshnag]], up the mountain behind [[Mirabar]], we reached the entrance of what looks like the place where we'll use the [[Gather Ulfgardian Relics|Ulfgardian relics]].** **8 relics in hand.** See [[Other Locations#The Relic Site Above Mirabar (working name)|the relic site]]
+- **🌪️ Air and ice elementals** *(new, S83)* — fought on the way up
+- **⬆️ We're all level 9** *(new, S83)*
+- **🗣️ [[Malakar]]'s job: find Weevil** *(new, S82)* — the S81 voice at the Goblet and Gems was **Malakar, a dwarf also looking for [[Worvil Forkbeard|Worvil "Weevil" Forkbeard]].** **Tip: Weevil is somewhere on the Blackford Road or the road to [[Other Locations#Longsaddle|Longsaddle]]**, not in the Sword Coast forests. **We agreed to find him and send him to The Cutlass in [[Other Locations#Luskan|Luskan]]**: ask the barkeep for Malakar, "Var sent him." See [[Find Worvil Forkbeard]]
+- **⛏️ Basilisks cleared out of the mines** *(new, S82)* — in [[Mirabar]]'s undercity, **the mining office sent us after the creatures they'd been seeing: bugs, weird squid things, and basilisks among healing crystals.** **Nearly petrified, but we cleared them out.** **"Our basilisk" is now with a shop owner** (Jaak's words)
+- **🏔️ [[Harshnag]] is waiting outside [[Mirabar]]** *(S81–S82)* — **he finished his preparations early** and is waiting to **go up the mountain with us.** We told him **how many relics we have**, and **went into town to stock up first.** See [[Harshnags Hunt]] **S82: we camped a night with him; he hunted with [[Gotrek Runehammer|Gotrek]] and [[Sir Joseph Gordon Die Hard|Sir Joseph]] and called them a good team. **✅ S83: we went up the mountain with him**
 - **🪓 The Axe of Mirabar owes us** *(new, S81)* — **[[Estelle Moonglow Platinum|Estelle]] mended the broken lift to the undercity**; **20 platinum from the town hall**
 - **📜 WANTED: [[Worvil Forkbeard|Worvil "Weevil" Forkbeard]]** *(new, S81)* — on the Goblet and Gems board: **5,000 gold, head to any Hall of Justice.** Also posted: **a house for rent in the military district** and **miners wanted on the eastern veins**
 - **⭐ [[Interitus]] leads the Gray Wolves** *(new, S81)* — **[[Envir Nightblaze]]** *("Syken" in our old notes)* **claimed the tribe by blood; Interitus came up the mountain and won it by trial by combat.** **We voted for the trial and stayed neutral**; he **calls us friends**, will **fight with us at the end if needed**, and is **sending people to track [[Countess Sansuri]]**

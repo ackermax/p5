@@ -3,7 +3,7 @@ tags: [party]
 player: Jbaire
 class: Rogue (Arcane Trickster)
 race: Elf
-level: 8
+level: 9
 ---
 
 # Estelle Moonglow Platinum
@@ -11,18 +11,27 @@ level: 8
 ![[Estelle.png]]
 
 > **Player:** Jbaire
-> **Race / Class:** Elf Rogue — **Arcane Trickster** — Level 8
+> **Race / Class:** Elf Rogue — **Arcane Trickster** — Level 9
 > **Background:** **Scribe**
 > **Languages:** Common, Elvish, Draconic, Thieves' Cant, Common Sign Language
 > **Faction:** **[[Harpers]] — Bright Candle** *(2nd rank, promoted by [[Krowen Valharrow]], S69)*
+> **D&D Beyond:** https://www.dndbeyond.com/characters/137129493
 
 ## Combat Quick Reference
 
-- **HP:** ~43
-- **AC:** ~12 (no armor — relies on Mage Armor, Uncanny Dodge)
-- **Speed:** 30 ft | **Initiative:** +2
-- **Proficiency Bonus:** +3
-- **Stats:** STR 8, DEX 14, CON 10, INT 15, WIS 13, CHA 12
+*(Checked against her D&D Beyond sheet at level 9, 2026-12-16.)*
+
+- **HP:** 48
+- **AC:** 14 unarmored (10 + DEX +4); 15 in the leather armor she carries but doesn't wear
+- **Speed:** 35 ft (Wood Elf) | **Initiative:** +4
+- **Proficiency Bonus:** +4
+- **Stats:** STR 8, DEX 18, CON 10, INT 16, WIS 13, CHA 12
+- **Sneak Attack:** 5d6
+- **Spellcasting (INT):** save DC 15, spell attack +7 | slots 4 / 2
+  - **Cantrips:** Mage Hand, Mending, Minor Illusion; Druidcraft *(Wood Elf)*
+  - **Prepared:** Detect Magic, Disguise Self, Identify, Unseen Servant, Misty Step, Suggestion
+  - **Wood Elf:** Longstrider, Pass without Trace
+- **New at 9: Magical Ambush.** If she's Invisible (e.g. from hiding) when she casts a spell on a creature, it has Disadvantage on its saves against that spell that turn.
 - **Equipped weapons:** Shortbow + Arrows, Shortsword
 - **Coin:** 31 gp
 
