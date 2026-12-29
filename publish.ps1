@@ -37,6 +37,45 @@ else {
 # whose push failed, so always compare against the remote before deciding.
 Invoke-Git @("fetch", "origin", $branch) "Failed to contact GitHub. Check your network and credentials."
 
+# If GitHub has commits this machine doesn't (a PR merged on the website,
+# Dependabot, an edit from another computer), the push would be rejected.
+# Merge them in first so the push can go through.
+$behind = [int](git rev-list --count "HEAD..origin/$branch")
+if ($behind -gt 0) {
+    Write-Host "GitHub has $behind commit(s) this machine doesn't. Merging them in first..." -ForegroundColor Cyan
+
+    # content/ is the Obsidian vault. Don't let a merge silently rewrite notes:
+    # stop and let a person decide.
+    $contentChanges = @(git diff --name-only "HEAD...origin/$branch" -- content)
+    if ($contentChanges.Count -gt 0) {
+        Write-Host ""
+        Write-Host "ERROR: The commits on GitHub change files in content/ (your vault):" -ForegroundColor Red
+        $contentChanges | ForEach-Object { Write-Host "  $_" -ForegroundColor Red }
+        Write-Host "Not merging automatically. Your work is committed locally but NOT published." -ForegroundColor Red
+        exit 1
+    }
+
+    $changedFiles = @(git diff --name-only "HEAD...origin/$branch")
+
+    & git merge --no-edit "origin/$branch"
+    if ($LASTEXITCODE -ne 0) {
+        & git merge --abort
+        Write-Host ""
+        Write-Host "ERROR: Couldn't merge GitHub's changes automatically (conflict). The merge was undone." -ForegroundColor Red
+        Write-Host "Your work is committed locally but NOT published." -ForegroundColor Red
+        exit 1
+    }
+
+    $depFiles = @("package.json", "package-lock.json", "quartz.config.yaml", "quartz.lock.json")
+    if ($changedFiles | Where-Object { $depFiles -contains $_ }) {
+        Write-Host ""
+        Write-Host "NOTE: The merged changes touched dependencies or plugins. Before your next local preview, run:" -ForegroundColor Yellow
+        Write-Host "  npm install" -ForegroundColor Yellow
+        Write-Host "  npx quartz plugin install --from-config" -ForegroundColor Yellow
+        Write-Host ""
+    }
+}
+
 $unpushed = @(git rev-list "origin/$branch..HEAD")
 if ($unpushed.Count -eq 0) {
     Write-Host "Nothing to publish - GitHub is already up to date." -ForegroundColor Yellow
